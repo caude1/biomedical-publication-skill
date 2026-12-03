@@ -285,6 +285,8 @@ Return:
 6. Any papers or fields that still need full-text access or author review.
 ```
 
+When the draft already exists, try: “Audit this manuscript and supplement against the supplied sources. Show me the consequential discrepancies, the source locations, and which parts you could check.” The [manuscript evidence audit](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/manuscript-evidence-audit.md) follows each citation use and material uncited claim in the deliverable.
+
 ### 9. Cut To A Word Limit
 
 Use this when the draft is over the journal's limit.

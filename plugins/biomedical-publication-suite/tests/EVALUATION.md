@@ -1,5 +1,7 @@
 # Evaluation for maintainers
 
+The [manuscript audit pilot](manuscript-audit-pilot/RESULTS.md) includes a Word/PDF draft, supplement, source workbook, frozen scoring key, and actual reports from v1.6.0 and the audit candidate. Give readers only their assigned skill and the packet. Keep scores, reports, and the fixture generator outside their working directories.
+
 Use code tests for the optional helpers and resource integrity. Use independent realistic writing tasks for the skill itself. A count of passing Python tests does not measure narrative quality.
 
 Run `python3 -m unittest discover -s tests -v` from the plugin root and `python3 scripts/validate_suite.py`. The checks do not require network. A small optional live identifier test can validate actual service compatibility; record provider/date and then replay its snapshot offline.

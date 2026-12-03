@@ -1,6 +1,6 @@
 {
   "name": "biomedical-publication-suite",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "Three research skills in one plugin: evidence-grounded biomedical manuscript drafting and revision, a senior-investigator audit that verifies, strengthens, and reorganizes a research project, and readable, reproducible scientific code.",
   "author": {
     "name": "caude1"

@@ -40,6 +40,8 @@ The helper preserves the input and writes a complete reconciled register plus pa
 
 ## Source-grounded extraction
 
+For an audit of an existing draft, start with the [manuscript evidence audit](manuscript-evidence-audit.md). Its extraction guidance also applies when comparing estimates from several reports.
+
 For reusable extraction records, one row per field/result, with source ID, field/value, unit, denominator, timepoint, comparison, source locator, version and short source quote where suitable. Verified numeric values must retain analysis population and measure definition. A table cell can use exact row/column labels and a brief cell excerpt; missing quotations need an explicit access/right/format reason and manual source inspection. Do not invent a quote to satisfy a schema.
 
 Distinguish extracted from calculated values. New calculations need code, input provenance, formula/assumptions, output and a check; never label a derived statistic as reported by the article. Extraction and citation scripts check record structure, not the truth of a quote or entailment.

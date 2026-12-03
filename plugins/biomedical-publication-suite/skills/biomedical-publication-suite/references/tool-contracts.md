@@ -2,7 +2,7 @@
 
 Use these only when a concrete file/metadata check benefits from deterministic assistance. The boundary is simple: a helper may answer a question that has a mechanical answer (does this identifier resolve, did this number change, is this interval ordered, does this row have a locator). Whether prose is clear, calibrated, well ordered or free of tics is judged by reading ([prose register](prose-register.md)), and no helper output should be used to decide it. The normal workflow is manual source reading, reasoning, editing and cold review. No script or particular file layout is mandatory for publication work. Commands are examples; replace `<skill-dir>` with the directory containing SKILL.md and use actual project paths.
 
-All bundled helpers use Python 3.10+ standard library; no pip package, API key or hosted agent service is required. Two helpers access the network. Identifier verification looks up public identifiers; read its [contract](identifier-verification.md) before use. The weekly `check_update.py` reads this skill's public version number and sends nothing else. The other helpers work locally, and no helper sends manuscript or data content anywhere.
+The core helpers use Python 3.10+ and the standard library. The optional Excel readback uses openpyxl when it is available. Two helpers access the network. Identifier verification looks up public identifiers; read its [contract](identifier-verification.md) before use. The weekly `check_update.py` reads this skill's public version number and sends nothing else. The other helpers work locally, and no helper sends manuscript or data content anywhere.
 
 ## Choose a tool for a specific need
 
@@ -11,6 +11,8 @@ All bundled helpers use Python 3.10+ standard library; no pip package, API key o
 | Start reusable records | `init_publication_package.py --repo-root . --profile lean` | Scientific facts; completed work |
 | Compare protected file anchors | `revision_invariants.py --source original.md --revised revision.md` | Meaning in prose, group assignments in complex displays, or citation scope |
 | Check public DOI/PMID identity | `verify_identifiers.py --input manuscript/literature_register.csv --fail-on-quarantine` | Claim support or complete publication-status review |
+| Find citation candidates in a manuscript | `manuscript_citations.py draft.docx` or `draft.md` (add `--context` for manuscript wording) | Complete coverage, ambiguous numeric markers, uncited claims, or support |
+| Recover evidence at a known location | `source_readback.py report.md --lines 12 15`, `source_readback.py results.csv --cell C4`, or `source_readback.py appendix.xlsx --sheet 'Adjusted models' --cell C4 --header-row 2` | Whether the chosen location, unit, population, or interpretation is correct |
 | Check citation relationships | `citation_audit.py --claim-register manuscript/claim_register.csv --literature-register manuscript/literature_register.verified.csv` | Truth of a supported flag; entailment or manuscript-wide coverage |
 | Check extraction record structure | `extraction_audit.py --input manuscript/extraction_ledger.csv` | Accuracy/authenticity of quotes or values |
 | Check numeric sanity | `results_audit.py --input manuscript/results_ledger.csv` | Model validity; exact P/CI compatibility; cross-artifact reconciliation |

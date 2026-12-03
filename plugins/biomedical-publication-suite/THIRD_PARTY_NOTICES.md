@@ -129,3 +129,7 @@ The redesign uses current ICMJE/EQUATOR/CONSORT/SPIRIT/TRIPOD+AI/STARD-AI/PRISMA
 - License: MIT.
 - Adopted in original language: the enumerated-limitations listicle and the "despite these limitations" pivot.
 - Not adopted: examples containing invented statistics, or blanket adverb, triad and passive-voice rules.
+
+## Manuscript evidence audit
+
+The design draws on the published description of selecting an evidence location and recovering its original wording, and on tracking coverage across source documents and worksheets. The audit workflow, local utilities, and synthetic clinical evaluation were developed for this suite. [Google DeepMind announcement](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) · [Citation Checker methods](https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf) · [Dataset Curator methods](https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf)

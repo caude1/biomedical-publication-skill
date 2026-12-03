@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.7.0 (2026-12-02)
+
+Audit the manuscript you will circulate against its sources, including repeated and grouped citations, captions, and uncited empirical claims. The report puts consequential discrepancies first, gives the source location and a proposed remedy, and states what was checked or could not be accessed. Source verification and an unaided cold read answer different questions.
+
+Full audits now report the number of citation uses, links, and distinct reports checked. A primary reader recovers consequential evidence from the original source. An independent second extraction is available for ambiguous or conflicting evidence. Optional local helpers inventory citation candidates and read back exact text lines or table cells. In a blinded synthetic comparison, both versions recovered all seven issues. The new audit made its coverage explicit.
+
+**How to use it**
+
+- “Audit this Word draft, its PDF, and the supplement against the source folder. Give me the changes that matter before I send it to coauthors.”
+- “Do these two studies really support the comparison in my Discussion? Check the population, time window, and adjustment model.”
+- “This table was corrected. Recheck every use of its estimate in the abstract, figure legends, and supplement.”
+
 ## 1.6.0 (2026-11-18)
 
 The plugin now holds three skills. Alongside the publication suite come **senior-investigator-audit**, which takes over an existing research project as its senior investigator (it reproduces the analysis, verifies every reported number, repairs errors, judges each analytic choice, runs only the analyses that earn their place, reorganizes the repository safely, and redrafts the paper), and **readable-scientific-code**, which writes and simplifies analysis code that its readers can follow and reproduce. All three use established packages and libraries by default and write custom code only for a stated reason. After an update, you now hear what changed since your previous version and how to use it.

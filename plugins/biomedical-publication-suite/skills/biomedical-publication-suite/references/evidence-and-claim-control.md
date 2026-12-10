@@ -22,6 +22,8 @@ Do not treat filenames, modification timestamps, a manuscript assertion, or mode
 
 Keep `verify_status` for identity only. Use claim-level `content_status`, `support_role`, and source locator/version for support; use source-level publication status fields separately. See [schemas](schemas.md). A real reference can be irrelevant, contradicted, inaccessible, or retracted. A manually populated 'verified' cell is an assertion that still needs evidence.
 
+For an original synthesis, verify the constituent observations and literature premises and identify the connection as the authors' interpretation. Individual papers can support different premises of a new explanation. A source for one premise carries only the claim attributed to it. [Develop the explanation](narrative-frameworks.md#develop-the-explanation)
+
 A claim/source link is one row. Multiple sources for one proposition use separate link rows with unique IDs and a shared `claim_group_id`; do not pack comma-separated IDs into a field. Numeric literature claims additionally map to extraction rows. Trace original results to exact output locators. When a results ledger is used, link its result IDs as well. Full manuscript review must also check for unregistered claims; registry coverage is not proven by validating registered rows.
 
 ## Revision invariants

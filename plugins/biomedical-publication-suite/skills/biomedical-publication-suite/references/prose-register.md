@@ -6,7 +6,7 @@ Do this review by reading, not with a script. Whether a shape is a tic depends o
 
 ## The test
 
-For each sentence ask: *does this sentence state a result, a method or an inference, or does it perform the arrival of one?* In a manuscript the estimate, the comparison and the design-matched verb carry the claim. A sentence that makes the reader feel a finding land, instead of telling them the finding, is staging. The fix is always the same: put the real subject in the subject slot, state the thing with its number, and stop.
+For each sentence ask: *does this sentence state a result, a method or an inference, or does it perform the arrival of one?* In a manuscript the estimate, the comparison and the design-matched verb carry the claim. A sentence that makes the reader feel a finding land, instead of telling them the finding, is staging. For a result, put the real subject in the subject slot and give the comparison and number. For an interpretation, state what the pattern explains and what observations make it plausible.
 
 The opposite failure matters as much. A confident rewrite tends to land in flat certainty, where an adverb or an absolute stands in for the evidence ("clearly demonstrates", "no evidence of"). Confidence in scientific prose comes from the estimate beside the claim, never from the adverb in front of it.
 
@@ -18,7 +18,7 @@ Scientific prose fails in three directions, and fixing one often produces anothe
 - **Loose.** Conversational or blunt phrasing a journal would not print: "the numbers don't lie", "patients fall through the cracks", "the clinic was flying blind". Informality usually hides imprecision; the formal version names the thing.
 - **Convoluted.** A sentence that carries a finding, two qualifiers and two contrasts, so the reader has to untangle which clause modifies what. This is the usual result of compressing a staged sentence instead of rebuilding it.
 
-The target is the sentence a careful clinician-scientist would write and a copy editor would leave alone: one main idea, the comparison stated outright, the number in it, formal without being ornate. When a sentence is flagged as any of the three, rebuild it from what it has to say; do not trade one failure for another.
+The target is the sentence a careful clinician-scientist would write and a copy editor would leave alone: one main idea, an explicit comparison and number where the sentence reports a result, formal without being ornate. When a sentence is flagged as any of the three, rebuild it from what it has to say; do not trade one failure for another.
 
 ## What to look for, by where it concentrates
 

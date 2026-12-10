@@ -1,0 +1,7 @@
+# Review of the scientific argument guidance
+
+Claude Code and Antigravity's Neon Orchestrator made independent proposals from a generalized brief. They received summaries of each other's proposals in the second round and approved the shared design in the third. The consultation used public concepts and fictional clinical examples.
+
+Both recommended precise reporting alongside a broader explanatory thesis. Claude's example linked low step counts, weak grip, and low hemoglobin to physiological reserve. Antigravity's example connected the timing of home blood pressure measurements with adherence and blood pressure. The cross-review exposed the same weakness in both. Several observations could agree with the proposed explanation because they share a confounder. The guidance asks authors to explain why the pattern makes a hypothesis worth proposing. It reserves claims of independent confirmation for evidence that warrants them.
+
+The agents agreed to drop quotas for explanations, fixed analysis templates, and routine placement of hypotheses in titles or abstracts. The revised guidance puts the scientific insight in the requested manuscript text, often the Discussion, and leaves room for a meaningful clinical or descriptive insight without a biological mechanism. It treats method development and implementation lessons as valid requested genres. The prospective evaluation checked a clinical manuscript, a sparse clinical report, and an explicit methods request. [Pilot results](RESULTS.md)

@@ -18,7 +18,7 @@ Read this before step 6. The rewrite presents the audited project the way its se
 
 The narrative decides everything downstream: which claims lead, the abstract's emphasis, paragraph order, the central figure, and the Discussion. It is also what the user decides on. Write it in `_audit/proposal/` before any prose.
 
-- **The chain.** What is known -> the unresolved tension -> why this study addresses it -> the pivotal finding -> what that finding changes. One principal contribution. Before choosing, compare two or three candidate frames: an unexpected pattern, a clinically consequential difference, a resolved conflict in the literature, a useful negative finding, a methodological advance, a mechanistic connection. Choose by importance, explanatory power, novelty supported by literature you actually retrieved, strength of evidence, and relevance to the reader. A small P value is not importance, and "first" needs a search behind it.
+- **The argument.** Start from a scientific tension, show why this study bears on it, and explain what the findings reveal together. Compare plausible frames by what a reader would understand differently. A useful negative finding, a conflict across settings, or a pattern that connects outcomes may carry more insight than the most precise estimate. For an empirical paper, methods and practical lessons usually support the scientific contribution. Lead with methods or implementation lessons when the author requests that genre.
 - **Allocate attention.** Central: developed fully. Supporting: enough detail to make the central claim convincing. Boundary-changing (contrary evidence, harms): enough to calibrate the claim, and if it changes the inference, the narrative changes. Secondary: a sentence or a table. Internal: omitted.
 - **Boundaries and storyline.** State what the design lets the paper claim, in the verbs it supports, and sketch the section storyline: title, abstract lead, central figure, Discussion opener.
 - **Before and after.** Keep the narrative you found beside the updated one, and for every element that moved, the evidence that moved it (a fix, a new analysis, a verified source) and what was promoted, subordinated, or dropped. This comparison is the heart of the report (`templates.md`, section 2).
@@ -40,7 +40,7 @@ Rewriting shifts expressed certainty, usually upward, and the shift compounds ac
 - *Association* (observational data without an identifying design): "was associated with", "was 40% higher among".
 - *Prediction:* "predicted", "discriminated (AUC 0.81)", "was well calibrated".
 - *Effect* (randomization, or a quasi-experimental design whose identifying assumptions you state): "reduced", "increased", "caused".
-- *Mechanism:* only with mechanistic evidence. Otherwise, one sentence in the Discussion proposing it as the explanation the data point to.
+- *Proposed explanation:* use language such as "we propose" or "one explanation is" when a pattern and relevant prior evidence motivate an untested account. Develop it in the Discussion by connecting the observations it explains. Where useful, name the rival or a prediction that would distinguish the account. Clinical, care-process, physiological, or epidemiologic explanations can carry the argument. Give a biological pathway space when the findings or prior evidence give it a reason to be there. State an established mechanism at the strength its direct evidence supports.
 
 **Tiers.** One central claim (two at most), the supporting claims that make it convincing, and secondary results reported briefly. Give narrative weight by importance, not by the number of analyses behind a result.
 
@@ -51,7 +51,7 @@ Rewriting shifts expressed certainty, usually upward, and the shift compounds ac
 - Find the sentence a colleague would repeat after hearing the talk. That sentence leads the abstract's results and conclusion, opens the Discussion, and decides the central figure.
 - The abstract conclusion says what was found and why it matters. It never ends on a limitation. The design is already named in the abstract's design line; restating "observational, so causality cannot be inferred" in the conclusion adds nothing.
 - The Introduction builds to the gap the study fills in as few paragraphs as the argument needs, and states the objective plainly.
-- The Discussion opens with the main finding and what it changes, then places it against the literature (especially the most recent and the most contradictory work), then explains the mechanism or interpretation the data point to, then gives limitations in one paragraph, then closes on the contribution.
+- The Discussion opens with the main finding and what it changes. Use prior work to explain the connection among the results or show where an expected pattern fails. Give a serious hypothesis enough space to make a case. Close on what the study teaches.
 - Cover each subject in one place (Mensh and Kording's rule). That is the structural reason caveats live in one section: a limitation stated in the abstract, again in the results, and again in the discussion is three dilutions of one point.
 - A title may state the finding when the design supports the verb.
 - Each paragraph has one job and hands off to the next. A reader should be able to say why paragraph B follows paragraph A.
@@ -61,7 +61,7 @@ Rewriting shifts expressed certainty, usually upward, and the shift compounds ac
 | Earlier-agent pattern | Rewrite |
 |---|---|
 | "X may potentially be associated with Y." | "X was associated with Y (OR 1.8; 95% CI 1.3 to 2.4)." |
-| "X may be an important component of Y." | State what the data show about X and Y, with the estimate. If they show little, cut the sentence. |
+| "X may be an important component of Y." | State the relevant observations. If they point to a broader explanation worth keeping, develop it where the reader can see what it explains and which parts are hypothetical. |
 | Abstract conclusion ending "…should be interpreted with caution given the observational design, and causal inference cannot be established." | Delete. End on the finding and its consequence. |
 | "Although not statistically significant, there was a trend toward…" | "The estimate among men was imprecise (OR 1.37; 95% CI 0.92 to 2.02)." Or report it in a table and move on. Never "trend". |
 | "…which may reflect limited power." | Delete. The interval already shows the precision. |
@@ -102,7 +102,7 @@ Methods must describe what the code actually does. Earlier agents' Methods secti
 
 ## 8. Register review, by hand
 
-The confident rewrite this skill asks for has its own failure mode. Earlier agents hedged; a rewrite that strips the hedges tends to land in flat certainty, where an adverb, a reassuring compound or an absolute stands in for the evidence: "clearly demonstrates", "rigorously validated", "fully adjusted", "no evidence of". That is not the confidence this skill wants. Confidence is the estimate, the interval and the design-matched verb in the sentence; an adverb in front of them adds nothing and invites the objection the number would have answered. The same goes for staging: "This is the key finding", "Rural patients did not simply die more often", a Discussion paragraph that ends on a maxim. State the finding with its number and stop.
+The confident rewrite this skill asks for has its own failure mode. Earlier agents hedged; a rewrite that strips the hedges tends to land in flat certainty, where an adverb, a reassuring compound or an absolute stands in for the evidence: "clearly demonstrates", "rigorously validated", "fully adjusted", "no evidence of". State a numerical result with the estimate, its uncertainty, and the design-matched verb. Then carry the scientific reasoning forward. A Discussion can use the broader pattern to motivate a specific explanation with clearly stated status. A claim about what the pattern means earns its place through this connection rather than emphatic wording.
 
 Do this review by reading every sentence in context, not with a phrase scan. Whether a shape is a tic depends on the section, the claim and the field. biomedical-publication-suite's `references/prose-register.md` is the guide: the families to look for by section, the shapes that are earned in scientific prose (real lists, literal terms such as "robust standard errors", short sentences in Methods, "Table 2 shows", discourse markers such as "Notably"), and the rules that protect the science. Four of its rules matter most here:
 
@@ -122,5 +122,5 @@ The report and your message to the user get the same review. Lead with findings 
 3. Every verb matches the claim list. There are no silent upgrades.
 4. Methods match the code.
 5. `publication_text_lint.py` from publication-artifact-refiner, if installed, for process leakage and filler.
-6. The register review in section 8 is done by reading: no staging, no certainty adverbs standing in for estimates, nothing added that the outputs do not contain, no phrase that leans on the pre-audit version.
+6. In the register review in section 8, check that every reported observation has a source, the argument explains how the findings fit together, and hypotheses remain recognizable as hypotheses. Read the draft as the newcomer will see it.
 7. Read the abstract alone, cold. Within its results and conclusion, a reader knows what was found and why it matters.

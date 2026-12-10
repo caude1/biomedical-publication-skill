@@ -26,6 +26,8 @@ Consider what the reader sees first. Give the main comparison enough space and c
 
 Give each figure one job. A figure that shows how groups were defined shows what defines them; validation, stability, and reproducibility belong in the text or a table. A small table of a few numbers rarely earns a figure, and two figures that answer the same question should become one. Every display choice needs a reason a reader would accept, among them the measure plotted, the chart form, offsets between groups, end labels, and whether panels sit side by side or stacked. Weigh the alternatives for this figure and tell the author why one was chosen.
 
+Panels can do that job together when a scientific insight depends on seeing two results side by side. For example, a contrast in physical capacity and a contrast in daily activity can reveal where improvement stops carrying over. Show the relevant comparison, time window, and population in each panel so the reader can interpret the connection at its actual strength.
+
 When asked to choose a layout or add information such as P values, consider the tradeoff for this particular figure and recommend one option. For a venue-specific choice, distinguish published examples from verified submission requirements.
 
 ## Tables

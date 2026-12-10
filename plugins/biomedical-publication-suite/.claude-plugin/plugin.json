@@ -1,6 +1,6 @@
 {
   "name": "biomedical-publication-suite",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "Four biomedical research skills for scientific exploration, manuscript writing, senior-investigator project audits, and readable scientific code.",
   "author": {
     "name": "caude1"

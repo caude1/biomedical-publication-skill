@@ -17,6 +17,8 @@ Before a near-final manuscript or figure is handed over, the skill runs [cold re
 
 For an open research question, try: “Read these results independently. What is the most consequential question they raise, and what could we check quickly?” The [Scientific Exploration skill](plugins/biomedical-publication-suite/skills/scientific-exploration/SKILL.md) can also help when a project stalls or an unexpected result suggests a different question.
 
+For an empirical manuscript, the suite looks for what the findings explain together. It can connect your results with prior work, develop a testable hypothesis in the Discussion, or show why a descriptive clinical finding changes expectations. [Narrative guidance](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/narrative-frameworks.md)
+
 ## What It Helps You Do
 
 - Find the main scientific story in a completed analysis project.

@@ -1,6 +1,6 @@
 # Judging the science and extending it
 
-Read this before steps 4 and 5. Judging asks whether each choice was right. Extending asks what the data can still show. Both serve one goal: the strongest true version of the paper.
+Read this before steps 4 and 5. Judge whether the analysis is sound, then ask what the findings can reveal together and which additional evidence would change that account.
 
 ## Contents
 
@@ -20,8 +20,8 @@ Read this before steps 4 and 5. Judging asks whether each choice was right. Exte
 Write the question in plain words: population, exposure or intervention (or predictor), comparator, outcome, time horizon, and the number that answers it (the estimand). Then ask:
 
 - **Is the question the one the analysis answers?** The common failures are a causal question paired with an associational analysis, an individual-level question asked of aggregate data, and a prediction question answered with an explanatory model.
-- **Is there a sharper version the data answer better?** For example, "how much of the gap does X explain" rather than "is X associated with Y", or the clinically decisive subgroup rather than everyone. A sharper question that changes the headline is a reframing: propose it as the updated narrative, for the user to decide.
-- **What is new?** What was known before, what this study adds, and who would do something differently if it is right. If the answer to the last question is "no one", the framing needs work before the prose does.
+- **What is the larger question these findings illuminate?** Examine whether an underlying process brings together several findings, an unexpected pattern exposes a gap in the usual account, or the same pattern appears in distinct settings. Specify the empirical question the analysis can answer, then develop the larger interpretation from it. Propose material changes of frame or primary analysis for the user's decision.
+- **What is new?** Ask what this study changes about how a reader understands the phenomenon, which expectations it challenges, or what people would investigate or do differently. A meaningful change in understanding can justify the contribution even when practice stays the same.
 - **Who says what the study is?** Dated protocols and plans establish what was intended; data and executed code establish what was done. A manuscript, README, or `SAP.md` written by an earlier agent can be retrospective or simply wrong. When the code and the paper disagree (a denominator the paper calls "trials" that includes observational studies, say), the intended question and eligibility criteria decide whether the code, the wording, or both are wrong. Correcting wording to match the established question is a repair; changing the question is a reframing.
 - **Don't lock onto a frame.** Compare two or three framings (the inherited one, the one the strongest result suggests, the one a clinician would care about) before settling. Early frame-lock is a characteristic failure of agent-run research. Nothing obliges the audit to approach the problem the way the original analysis did; for a consequential choice, generate genuinely different approaches and compare them before recommending one.
 - **Build on what was approved.** When coauthors or a PI approved an earlier version, its framing, structure and wording are an asset. Keep what the evidence still supports, change what it does not, and say why each change was needed.
@@ -84,7 +84,7 @@ Earlier agents undersold as often as they erred. Look for:
 
 Each of these can strengthen the paper without a single new model.
 
-Compare the inherited story with the strongest credible alternative. Ask what would change for a knowledgeable reader and whether that answer is already in the outputs. If the alternative depends on unexplained variation, use quick checks in the working copy to see what might account for it. When a substantive analysis earns its place, compare what the explanations predict and register the discriminating comparison before running it. If answering the question requires an unavailable linkage or follow-up, identify the missing evidence and present what the verified results support today. Use scientific-exploration when the task is to choose a new research direction.
+Compare the inherited story with the strongest credible alternative. Bring relevant patterns and prior observations into the same argument. A rise in early appointment offers alongside flat completion, for example, can raise the question of where barriers occur along the care pathway. Check where that interpretation fits and whether an alternative accounts for the same observations. Use quick checks in the working copy to explore the pattern. When a substantive analysis earns its place, compare what the explanations predict and register the discriminating comparison before running it. If answering the question requires an unavailable linkage or follow-up, name it and preserve the hypothesis at its true strength. Use scientific-exploration when the task is to choose a new research direction.
 
 ## 5. Extend: where to look
 
@@ -149,6 +149,8 @@ Use the available tools (PubMed, scite, paperclip, web search) to answer three q
 - Does recent work contradict it?
 - What is the best comparison number?
 
+Look also for work that explains a different part of the pattern, including across neighboring clinical or scientific fields. Verify the specific findings you bring together. The explanation tying them to this study may be new and should be presented as the authors' interpretation or hypothesis.
+
 Cite only what you retrieved, check for retractions and corrections, and verify every DOI or PMID. Claim "first" only after a search that supports it, and then state it plainly ("no previous study has…").
 
 ## 10. Fatal flaws and salvage
@@ -163,11 +165,8 @@ A flaw is fatal when the central finding is invalid and no fix or redesign withi
 
 Attempt the fix before declaring the flaw fatal. If the corrected analysis still supports a real claim, even a weaker one, the flaw is not fatal; the framing changes.
 
-Salvage options:
+Start with the clinical or scientific question that remains worth answering. Look for a credible descriptive finding that changes an expectation, a different question the same data can answer, or a feasible new observation that could settle the most consequential uncertainty.
 
-- a descriptive or methodological contribution;
-- a different question the same data answer well;
-- a feasibility or pilot framing that motivates a future study;
-- folding the work into a related project.
+If those avenues leave little scientific contribution, say so and recommend a sensible next step, such as folding the work into a related project. A substantive methodological contribution can be offered as an option for the author when it stands on its own. Write in that genre when the author asks for it.
 
 Present the flaw and the salvage in the report, as the first recommendation. Do not carry out the salvage without approval.

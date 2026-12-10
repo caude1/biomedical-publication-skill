@@ -21,6 +21,8 @@ Start with the research decision, the evidence actually available, and the const
 
 Look for a change in the problem that would alter what you measure or predict. Try a different time origin, denominator, setting, or level of explanation. Ask what should have appeared but did not, whether a stable average conceals opposing patterns, or which parts of a process actually vary. An analogy is useful when its relationships map to this setting and suggest an observable prediction. Keep an unusual idea when it offers real upside, even if the first step is modest. Use the [exploration guide](references/exploration-guide.md) when an example or a second way into a problem would help.
 
+Ask whether an overarching hypothesis could connect patterns in different outcomes, groups, or studies and predict something new. Think past the immediate comparison when the larger question matters. Look for what the hypothesis explains, what would count against it, and which promising observation would advance it. Keep an ambitious idea alive when one small dataset can only illuminate part of it.
+
 ## Run an informative probe when it is in scope
 
 Look around freely with authorized data. Inspect rows, make rough plots, try a more revealing scale, or compare simple counts without writing a protocol, completing a literature review, or building a reproducible pipeline first. If a pattern earns a targeted probe, say what the credible explanations predict and what result would change your mind. A measurement or selection explanation matters when it could change what you do next. If explanations can coexist, ask which part of the pattern each could explain.

@@ -163,6 +163,6 @@ The useful presentation settings remain. A helper may earn its place when substa
 
 ## Working with the other skills
 
-During analysis coding, call out a consequential pattern or a simple check it suggests. In authorized exploratory work, use a scratch chunk or quick plot when it helps. Formalize it once someone needs to recover a result or build on it. Keep the primary analysis reproducible. In a readability-only task, surface the idea in your handoff and preserve the analysis and outputs.
+During analysis coding, call out a consequential pattern or a simple check it suggests. When related results bear on a larger question, make their comparison easy to follow and preserve the purpose of each analysis. In authorized exploratory work, use a scratch chunk or quick plot when it helps. Formalize it once someone needs to recover a result or build on it. Keep the primary analysis reproducible. In a readability-only task, surface the idea in your handoff and preserve the analysis and outputs.
 
 Figures and tables meant for a manuscript follow biomedical-publication-suite guidance. Use senior-investigator-audit for a full project audit and scientific-exploration to decide which open question or new test is worth pursuing.

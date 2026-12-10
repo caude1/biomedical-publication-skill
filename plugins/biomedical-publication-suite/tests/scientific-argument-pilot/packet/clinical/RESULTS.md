@@ -1,0 +1,3 @@
+# Fictional patient-reported recovery study
+
+A consecutive cohort of 78 adults had an uncomplicated outpatient distal radius fracture treated according to usual care. At six weeks, 61 described little or no pain at rest. Of those 61, 28 reported continuing difficulty preparing food or opening containers. All questionnaires were complete. These were prespecified descriptive items from the same visit. The study did not record tasks requiring greater strength, movement-evoked pain, individual treatment exposure, therapist examination, work demands, or changes over time. There was no comparison group and no biological testing.

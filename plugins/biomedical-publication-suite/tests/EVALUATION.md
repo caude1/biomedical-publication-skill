@@ -1,5 +1,7 @@
 # Evaluation for maintainers
 
+The [scientific argument pilot](scientific-argument-pilot/RESULTS.md) checks whether the suite builds a consequential argument across results, preserves the meaning of each finding, and follows an explicit methods-paper request. The test distinguishes a good author note from a good manuscript opening.
+
 The [Scientific Exploration pilot](scientific-exploration-pilot/RESULTS.md) tests question choice, updating on new evidence, and using the strongest supported result in writing and audit. Its fictional clinical case releases the dispatcher linkage only after the first research recommendation.
 
 The [manuscript audit pilot](manuscript-audit-pilot/RESULTS.md) includes a Word/PDF draft, supplement, source workbook, frozen scoring key, and actual reports from v1.6.0 and the audit candidate. Give readers only their assigned skill and the packet. Keep scores, reports, and the fixture generator outside their working directories.

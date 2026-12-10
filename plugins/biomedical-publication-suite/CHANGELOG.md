@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.9.0 (2026-12-10)
+
+Develop the most consequential scientific argument the findings can illuminate. Connect results across outcomes, time, populations, and related literature. Report measured results precisely and give promising explanations room in the Discussion, with their actual status clear. A meaningful clinical or descriptive insight can carry the paper on its own. Methods and lessons-learned articles remain available when requested.
+
+The audit now looks for important interpretations the draft misses as well as claims it overstates. Exploration keeps broader hypotheses in view when an initial check answers only one part. Coding and figure guidance help readers see relationships across the results.
+
+**How to use it**
+
+- “Read these results together and tell me the most interesting scientific argument they support.”
+- “Draft a Discussion opening that explains this unexpected pattern and connects it with the prior work.”
+- “Audit our current story. Tell me where it undersells the data, which explanation is worth developing, and what evidence would change it.”
+
 ## 1.8.0 (2026-12-10)
 
 Scientific Exploration is the fourth skill in the suite. It helps find a better research question in an unexpected result, compare explanations, and pick a small analysis that could change the next step. When the right test needs unavailable evidence, it identifies what is missing and what the evidence would resolve.

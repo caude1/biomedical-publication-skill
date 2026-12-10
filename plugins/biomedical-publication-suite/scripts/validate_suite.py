@@ -10,6 +10,12 @@ from urllib.parse import unquote
 
 ROOT=Path(__file__).resolve().parents[1]
 SKILL=ROOT/'skills/biomedical-publication-suite'
+REQUIRED_SKILLS = {
+    'biomedical-publication-suite',
+    'readable-scientific-code',
+    'scientific-exploration',
+    'senior-investigator-audit',
+}
 # Files every skill in the plugin carries an identical copy of, so each skill also works on its own.
 SHARED=['scripts/check_update.py','references/updates.md','VERSION','LICENSE.txt']
 
@@ -69,6 +75,9 @@ def validate(root: Path=ROOT) -> list[str]:
         errors.append('Plugin name differs from the packaged skill name')
     if not (root/manifest.get('skills','missing')).is_dir(): errors.append('Missing declared skill directory')
     skills=skill_dirs(root)
+    missing_skills = REQUIRED_SKILLS - {each.name for each in skills}
+    for name in sorted(missing_skills):
+        errors.append(f'Missing skills/{name}/SKILL.md')
     for each in skills:
         check_skill(each, errors)
     # Shared files are identical in every skill, and the version matches the manifest.

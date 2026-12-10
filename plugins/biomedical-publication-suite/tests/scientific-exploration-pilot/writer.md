@@ -1,0 +1,5 @@
+A recorded arrival at an in-network receiving center within six hours of the first transfer request, the prespecified endpoint, occurred for 96 of 160 eligible referrals (60%) both before and after the transfer desk launched. In an exploratory analysis linking referrals to dispatch records, 40 of 80 nighttime referrals (50%) had a confirmed arrival at any receiving center within six hours in each period, including 2 out-of-network arrivals before launch and 10 after (arrival status within six hours was unknown for 1 referral before launch and 2 after).
+
+**Editorial note**
+
+I used the linked nighttime result because the eight additional confirmed out-of-network arrivals matched the eight fewer recorded in-network arrivals, which fell from 38 to 30. I removed the dashboard comparison because its clock started at the first request before launch and when a coordinator began handling the ticket after launch. The descriptive comparison supports reporting the observed arrivals and leaves the effect of the desk on wait times and access, and the case for wider implementation, unresolved.

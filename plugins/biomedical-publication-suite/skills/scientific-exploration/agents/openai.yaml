@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Exploration"
+  short_description: "Find consequential questions and test rival explanations."
+  default_prompt: "Use $scientific-exploration to find the most consequential question in these results and choose a small analysis that could change what we do next."

@@ -1,18 +1,20 @@
 {
   "name": "biomedical-publication-suite",
-  "version": "1.7.0",
-  "description": "Three research skills in one plugin: evidence-grounded biomedical manuscript drafting and revision, a senior-investigator audit that verifies, strengthens, and reorganizes a research project, and readable, reproducible scientific code.",
+  "version": "1.8.0",
+  "description": "Four biomedical research skills for scientific exploration, manuscript writing, senior-investigator project audits, and readable scientific code.",
   "author": {
     "name": "caude1"
   },
   "skills": "./skills/",
   "interface": {
     "displayName": "Biomedical Publication Suite",
-    "shortDescription": "Write, audit, and code biomedical research.",
-    "longDescription": "Three skills for biomedical research. biomedical-publication-suite finds the strongest defensible story and writes and refines manuscripts, figures, supplements, letters, and reviewer responses. senior-investigator-audit takes over a research project as its senior investigator: it reproduces and verifies the analysis, judges each analytic choice, runs only the analyses that earn their place, reorganizes the repository safely, and redrafts the paper. readable-scientific-code writes and simplifies analysis code that its readers can follow and reproduce, using established packages instead of reinventing them.",
+    "shortDescription": "Explore, write, audit, and code biomedical research.",
+    "longDescription": "Scientific Exploration finds consequential research questions, develops competing explanations, and chooses informative probes. Biomedical Publication Suite finds the strongest supported contribution and develops manuscripts, figures, supplements, and reviewer responses. Senior Investigator Audit reproduces the analysis, verifies its claims, and proposes improvements. Readable Scientific Code makes analyses easier to follow and reproduce.",
     "developerName": "caude1",
     "category": "Research",
     "capabilities": [
+      "Find and reframe consequential scientific questions",
+      "Explore surprising results and design informative probes",
       "Find the manuscript story",
       "Draft full manuscripts",
       "Refine abstracts and display text",

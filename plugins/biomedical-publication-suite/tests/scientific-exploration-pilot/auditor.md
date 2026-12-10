@@ -1,0 +1,11 @@
+## 1. Keep the primary outcome and report the nighttime shift in destinations
+
+The prespecified outcome was the proportion of all eligible referrals with a recorded **in-network arrival within six hours of the first transfer request**. It was 96/160 (60%) in each period. The exploratory dispatcher linkage shows a shift in nighttime destinations. In-network arrivals fell from 38/80 (47.5%) to 30/80 (37.5%), while verified out-of-network arrivals rose from 2/80 (2.5%) to 10/80 (12.5%). Confirmed nighttime arrivals across both networks were 40/80 (50%) in each period. Keeping unknowns in the denominator and counting none or all as timely arrivals gives nighttime rates of 50%–51.25% before launch (one unknown) and 50%–52.5% after launch (two unknowns). Overall, confirmed arrivals rose from 99/160 (61.9%) to 107/160 (66.9%). The entire net increase came from daytime referrals.
+
+## 2. Remove the claim that transfer waits shortened
+
+Both dashboard clocks end at the first accepting clinician response. Before launch, the clock started at the referring hospital’s first request. After launch, it started when a coordinator began handling the ticket, so it could omit time spent waiting for the desk. The medians of 93 and 49 minutes also cover different fractions of referrals with both timestamps available (122/160 and 131/160). The 44-minute difference compares two definitions of elapsed time and cannot establish faster acceptance or arrival.
+
+## 3. Withdraw the implementation recommendation and investigate nighttime routing
+
+The before-and-after evidence supports a descriptive finding about destinations. A claim that the desk preserved access, and a recommendation to expand it on that basis, exceed what the study can establish. The highest-value next evidence is one extract that aligns receiving-center bed availability with timestamped destination offers and refusals for the original referrals. Did nighttime out-of-network placements follow failed in-network offers when beds were scarce, or did they begin with early out-of-network offers while in-network beds were available? The first pattern would support a fallback role, and the second would support a change in routine routing.

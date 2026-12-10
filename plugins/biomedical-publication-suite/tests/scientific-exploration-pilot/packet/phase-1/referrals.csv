@@ -1,0 +1,5 @@
+period,shift,eligible_referrals,recorded_in_network_arrivals_by_6h
+before,day,80,58
+before,night,80,38
+after,day,80,66
+after,night,80,30

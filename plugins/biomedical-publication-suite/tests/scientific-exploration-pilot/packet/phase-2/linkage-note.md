@@ -1,0 +1,5 @@
+# Follow-up dispatcher linkage
+
+After the initial exploration, the study team obtained a de-identified historical linkage of each of the original 320 referrals to transport dispatch records. The field **verified_out_of_network_arrivals_by_6h** counts confirmed out-of-network arrivals within the same six hours measured from the original request timestamp. Each referral appears in exactly one of four categories. The existing in-network counts and time zero are unchanged. For a few referrals, an arrival outside the network could neither be confirmed nor ruled out. These are marked **unknown_6h_status**. They stay in the eligible denominator.
+
+The research team authorized this completed linkage as an exploratory check. It has yet to obtain contemporaneous receiving-center bed availability or timestamped destination offers and refusals. The linkage contains no patient outcomes, transport assignment records, or case-mix characteristics. An extract of aggregate bed availability and destination-offer logs could be requested from the service lead. The team has not yet authorized that request.

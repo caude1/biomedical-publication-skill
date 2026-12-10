@@ -2,17 +2,20 @@
 
 Turn a biomedical study folder into the paper it is trying to become.
 
-Biomedical Publication Suite is a plugin of three Agent Skills for biomedical research:
+Biomedical Publication Suite is a plugin of four Agent Skills for biomedical research:
 
 - **biomedical-publication-suite** helps a coding agent review a study folder, understand the analysis outputs, find the strongest scientific story, decide what belongs in the paper, and draft or revise publication-ready materials.
 - **senior-investigator-audit** takes over an existing research project as its senior investigator. It reproduces the analysis, verifies every reported number, repairs errors, judges each analytic choice, runs only the few new analyses that earn their place, reorganizes the repository safely, and redrafts the paper. It changes nothing in the project until you approve its recommendations.
 - **readable-scientific-code** writes and simplifies analysis code (notebooks first, then scripts where they fit) that its readers can follow, explain, and reproduce, without changing results.
+- **scientific-exploration** finds consequential questions, develops competing explanations, and chooses a small informative probe or identifies the decisive data to obtain.
 
-All three use established packages and libraries by default and write custom code only for a stated reason.
+The skills use established packages and libraries by default and write custom code only for a stated reason.
 
 It is built for real research projects with figures, tables, model outputs, notes, partial drafts, reviewer comments, journal instructions, and messy intermediate files. The goal is not to summarize everything in the folder. The goal is to help the agent write like a careful biomedical author: clear, accurate, confident where the evidence supports confidence, and honest about what still needs author review.
 
 Before a near-final manuscript or figure is handed over, the skill runs [cold reads](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/cold-reader-rounds.md): fresh subagents that know nothing about the project read the actual draft or rendered figure from different perspectives, the main agent weighs their feedback against the evidence and revises, and new readers check the result. New figures start from a [house style](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/figure-house-style.md) meant to look at home in a major clinical journal; it is a default the agent adapts, not a rule set. See the [synthetic two-panel figure](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/assets/figure-example.png) with its [print PDF](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/assets/figure-example.pdf) and [R script](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/assets/figure-example.R).
+
+For an open research question, try: “Read these results independently. What is the most consequential question they raise, and what could we check quickly?” The [Scientific Exploration skill](plugins/biomedical-publication-suite/skills/scientific-exploration/SKILL.md) can also help when a project stalls or an unexpected result suggests a different question.
 
 ## What It Helps You Do
 
@@ -29,7 +32,7 @@ Before a near-final manuscript or figure is handed over, the skill runs [cold re
 
 ## Install
 
-The skill works in Claude Code and Codex, and in any other agent that reads Agent Skills. The repository is called `biomedical-publication-skill`; the plugin and every install or update command use the name `biomedical-publication-suite`. One install gives you all three skills.
+The skill works in Claude Code and Codex, and in any other agent that reads Agent Skills. The repository is called `biomedical-publication-skill`; the plugin and every install or update command use the name `biomedical-publication-suite`. One install gives you all four skills.
 
 You can also paste this into Claude Code or Codex and let the agent do it:
 
@@ -73,8 +76,9 @@ Agents usually pick the right skill from an ordinary request. To call one by nam
 | Publication suite | `$biomedical-publication-suite` | `/biomedical-publication-suite:biomedical-publication-suite` |
 | Senior investigator audit | `$senior-investigator-audit` | `/biomedical-publication-suite:senior-investigator-audit` |
 | Readable scientific code | `$readable-scientific-code` | `/biomedical-publication-suite:readable-scientific-code` |
+| Scientific exploration | `$scientific-exploration` | `/biomedical-publication-suite:scientific-exploration` |
 
-After a folder install in Claude Code, the names are shorter: `/biomedical-publication-suite`, `/senior-investigator-audit`, and `/readable-scientific-code`.
+After a folder install in Claude Code, the names are shorter: `/biomedical-publication-suite`, `/senior-investigator-audit`, `/readable-scientific-code`, and `/scientific-exploration`.
 
 ### Getting updates
 
@@ -85,13 +89,15 @@ After a folder install in Claude Code, the names are shorter: `/biomedical-publi
   codex plugin marketplace upgrade biomedical-publication-suite
   ```
 
-- **Zip installs** do not update. Download the zip from the [latest release](https://github.com/caude1/biomedical-publication-skill/releases/latest) again and replace the folder.
+- **Zip installs** do not update. Download the zip from the [latest release](https://github.com/caude1/biomedical-publication-skill/releases/latest) again and install or replace the skill folders.
 
 Each release is listed on the [releases page](https://github.com/caude1/biomedical-publication-skill/releases) with a short note on what changed. About once a week, when you use one of the skills, it checks for a newer version and offers to update. After an update, the agent tells you what changed since the version you had and gives a short tutorial on using what is new. It sends nothing about you or your work; set `BPS_UPDATE_CHECK=off` to turn the weekly check off.
 
 ### Other agents
 
-For an agent without a plugin system, download `biomedical-publication-suite.zip` from the [latest release](https://github.com/caude1/biomedical-publication-skill/releases/latest) and unzip it into that agent's skills folder, for example `~/.gemini/skills/` for Gemini CLI. The zip holds the three skill folders. Gemini CLI can also install them directly once you are signed in to Gemini, one command per skill:
+For Antigravity or its CLI, install the skill folders in `~/.gemini/config/skills/` for all projects or `.agents/skills/` within one project. [Antigravity skill locations](https://antigravity.google/docs/skills/)
+
+For an agent without a plugin system, download `biomedical-publication-suite.zip` from the [latest release](https://github.com/caude1/biomedical-publication-skill/releases/latest) and unzip it into that agent's skills folder, for example `~/.gemini/skills/` for Gemini CLI. The zip holds the four skill folders. Gemini CLI can also install them directly once you are signed in to Gemini, one command per skill:
 
 ```bash
 gemini skills install https://github.com/caude1/biomedical-publication-skill.git --path plugins/biomedical-publication-suite/skills/biomedical-publication-suite
@@ -103,6 +109,10 @@ gemini skills install https://github.com/caude1/biomedical-publication-skill.git
 
 ```bash
 gemini skills install https://github.com/caude1/biomedical-publication-skill.git --path plugins/biomedical-publication-suite/skills/readable-scientific-code
+```
+
+```bash
+gemini skills install https://github.com/caude1/biomedical-publication-skill.git --path plugins/biomedical-publication-suite/skills/scientific-exploration
 ```
 
 ### Several agents on one computer

@@ -1,6 +1,13 @@
 # Portable agent adapters
 
-The portable payload is the three skill folders under `skills/` relative to this plugin root: `biomedical-publication-suite`, `senior-investigator-audit`, and `readable-scientific-code`. Each works on its own; install all three to get the whole suite. Use the client's supported skill loader or point it at that directory. Keep one canonical source and aliases where practical; do not maintain competing copies.
+The portable payload is the four skill folders under `skills/` relative to this plugin root. Each works on its own. Install all four for the whole suite:
+
+- [Scientific Exploration](../skills/scientific-exploration/SKILL.md) for choosing consequential questions and investigating surprises.
+- [Biomedical Publication Suite](../skills/biomedical-publication-suite/SKILL.md) for finding and writing the main contribution.
+- [Senior Investigator Audit](../skills/senior-investigator-audit/SKILL.md) for verifying and improving an existing project.
+- [Readable Scientific Code](../skills/readable-scientific-code/SKILL.md) for code readers can follow and reproduce.
+
+Use the client's supported skill loader and keep one canonical source, with aliases where practical.
 
 [Claude Code](claude-code.md), [Gemini CLI](gemini-cli.md), and [other clients](other-agents.md) describe the local adapters. These are compatibility entrypoints, not separate scientific implementations. Client discovery behavior may differ by installed version; verify the skill is visible before claiming integration.
 

@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.8.0 (2026-12-10)
+
+Scientific Exploration is the fourth skill in the suite. It helps find a better research question in an unexpected result, compare explanations, and pick a small analysis that could change the next step. When the right test needs unavailable evidence, it identifies what is missing and what the evidence would resolve.
+
+The writing skill now explicitly compares plausible organizing contributions and develops the most consequential one the evidence supports. Project audits look for overlooked strengths and informative follow-ups while the researcher keeps control of implementation and the primary analysis. The coding skill surfaces consequential patterns and keeps authorized exploratory work identifiable.
+
+Early investigation can use hunches, rough plots, and informal checks. The audit register covers substantive new analyses and observations that change the interpretation. Evidence and reproduction effort grow when a result is relied on or shared. The researcher decides what to take forward and owns the final scientific claims.
+
+**How to use it**
+
+- “Look at these results with fresh eyes. What is the most interesting question they raise, and what could we check quickly?”
+- “Audit this project and tell me which result we are underselling and which analysis could change the interpretation.”
+- “Find the strongest evidence-supported story in this draft and show me how it should change the Discussion.”
+
 ## 1.7.0 (2026-12-02)
 
 Audit the manuscript you will circulate against its sources, including repeated and grouped citations, captions, and uncited empirical claims. The report puts consequential discrepancies first, gives the source location and a proposed remedy, and states what was checked or could not be accessed. Source verification and an unaided cold read answer different questions.

@@ -182,7 +182,8 @@ def update_instructions(kind: str) -> list[str]:
         ]
     return [
         f"Download {NAME}.zip from {RELEASES_URL}",
-        "and replace each of this plugin's skill folders with the one in the zip.",
+        "Extract the skill folders you want into your agent's skills directory. "
+        "Replace older copies of those folders and add any new skills you want to use.",
     ]
 
 

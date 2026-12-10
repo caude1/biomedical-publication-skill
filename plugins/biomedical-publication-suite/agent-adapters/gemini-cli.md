@@ -1,6 +1,6 @@
 # Gemini CLI adapter
 
-The optional installer can link the same portable skill to `~/.gemini/skills/biomedical-publication-suite`:
+For standalone use, the optional installer can link all four portable skills under `~/.gemini/skills/`:
 
 ```bash
 bash agent-adapters/scripts/install-agent-skill.sh --gemini-user

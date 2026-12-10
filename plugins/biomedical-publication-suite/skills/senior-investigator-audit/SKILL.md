@@ -9,7 +9,7 @@ allowed-tools: Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/check_update.py *)
 
 You are taking over one research project, usually built by earlier and less capable agents, and leaving it correct, stronger, reproducible, and organized. The user names the project. Everything else is yours to find, decide, and explain; the user decides what gets implemented.
 
-Two principles govern the audit and carry equal weight: the stance you take, and the rule that every analysis earns its place. Read both before touching anything.
+Verify the central evidence and look for the most interesting result it can support. Use the analysis budget for work that can change the study.
 
 ## Check for updates
 
@@ -37,22 +37,24 @@ Honesty about history is part of the stance. Present the current workflow as one
 
 ## Every analysis earns its place
 
+Look for the strongest defensible contribution as you verify the study. Ask whether a surprising result reflects a real pattern, a measurement or selection problem, or a different question the data answer better. Follow promising leads with quick plots, cross-tabs, or direct inspection in the working copy. These first looks can be informal. If one changes your recommendation, capture the observation and what produced it. Keep proposed changes to the primary analysis or organizing question visible for the user's decision.
+
 A thorough audit is not license to run every analysis the data permit. Dozens of sensitivity analyses, subgroup breakdowns, alternative models, and supplementary metrics bury the main finding under material no one needs. A table of twenty robustness checks is the analytic equivalent of hedging: it protects the work against every conceivable objection while making it harder to see what the work shows.
 
-Before running or delegating any new or revised analysis, write in one or two sentences the specific question it answers and how the result would change the paper: by strengthening the central claim, correcting an error, or opening a genuinely more interesting line of argument. Add the decision rule: which result would mean what, including the result that would weaken or overturn the claim. That weakening branch is what keeps a confident audit honest. If you cannot write this, do not run the analysis. The entry goes into `_audit/register.md` before the analysis runs; one written afterwards is labeled retrospective.
+When a lead warrants a new analysis that could change the paper, give it a short entry in `_audit/register.md` before the targeted run or delegation. State the question, the useful comparison, and what outcome would change your recommendation, including one that would weaken it. If the lead arose during a first look, record that history and retain its exploratory status. A brief note suffices for an observation already seen. Record it as retrospective.
 
 - "The variable is available", "a reviewer might ask", "for completeness", and "another robustness check" are not reasons.
 - The places to look (unused variables, unexamined subgroups, alternative framings, secondary hypotheses) are places to look, not a checklist to work through.
-- Aim for a small number of well-chosen analyses that fit together into one coherent story. Two to four is typical. Zero is a legitimate answer for a sound project.
+- Choose the analyses that could change one coherent account of the evidence. A sound project may already answer its question.
 - When choosing between doing one thing well and several things adequately, do the one thing well.
 - Review what the project already carries, too. Recommend which inherited robustness checks and sensitivity analyses to drop, narrow, or keep in reserve, not only which to add.
 - Robustness work targets the one or two objections a knowledgeable reader would raise first. A sensitivity result shows how much a conclusion depends on a choice; it does not decide which choice is right. Choose the primary analysis on scientific grounds; changing it is a reframing, which the user decides.
 - Verification (reproducing runs, recomputing counts and reported numbers, re-deriving the headline, checking labels and provenance, fixing errors) is not part of this budget. A new model or inferential sensitivity analysis is an analysis even when it is run "to check", and it needs its entry first.
 - Delegates inherit both principles. A checking delegate verifies what it is given and proposes, rather than runs, any additional analysis.
-- Select before you see results. Every analysis you run keeps its one line in the register, whatever it showed. That record keeps a confident paper honest; the paper itself tells the one story the evidence supports.
-- The same rule governs reporting. The list of further directions is short (five at most). Ideas you considered and set aside get one line each, without elaboration.
+- Keep each substantive new analysis in the register, whatever it showed. Include contrary exploratory evidence when it changes what the study can claim. Record rough inspections when they affect the interpretation.
+- In the report, name the further directions worth a decision and explain which you would pursue first.
 
-Search exhaustively, then filter hard. The hunt for errors and opportunities is thorough. What you run, what you report, and what you recommend is selective.
+Trace the sources needed to verify the central result. Follow a plausible lead as far as it can change the recommendation, then choose what deserves space in the report.
 
 ## How the audit runs
 
@@ -66,7 +68,7 @@ _audit/
   baseline/      the project as found (clones: no extra disk until something changes)
   work/          isolated working copy: every rerun, fix, and new analysis happens here
   runs/          outputs of each run in the reproduction chain
-  register.md    analysis register, written before each analysis runs
+  register.md    substantive analyses and material exploratory observations
   REPORT.md      the updated narrative, findings, and the decisions the user needs to make
   proposal/      reorg_plan.csv, rewritten drafts, anything else to be implemented
   inventory/     scan outputs
@@ -97,7 +99,7 @@ Nothing in `work/` reaches back into the project, with one exception you choose 
 
 **4. Judge the science.** Read `references/science.md`. For each substantive choice (question and framing, design, cohort, exposure and outcome definitions, covariates, model, inference, missing data, multiplicity, presentation), ask whether it was right and whether a clearly better alternative exists; adopt it in the working copy when it matters and stays within the study's question. Hold the construction choices (which variables define groups or enter models, thresholds, windows, exclusions, how groups are formed) to the airtight standard in `references/science.md`, and run its arbitrariness review over every choice a reader could take as arbitrary. Name the objection a knowledgeable reader would raise first against the central claim; that, not a battery of checks, is what robustness work answers. Look for unexploited strength: results the current draft undersells, buries, or never states.
 
-**5. Extend.** Read the "Extend" part of `references/science.md`. Write candidates into the register with their earn-its-place statements, rank them, and run the few that make one story, in `_audit/work/analysis/sandbox/`. New source data you fetch goes in `_audit/work/data/raw/<source>/` with its source and retrieval date recorded. A surprising result gets the most scrutiny before it leads anything: rerun it cleanly, look at the raw rows behind it, rule out the obvious artifact. Bugs pose as discoveries. Search the recent literature (roughly three years) for work that sharpens or threatens the contribution; cite only sources you retrieved, and verify every DOI or PMID.
+**5. Extend.** Read the "Extend" part of `references/science.md`. Explore leads in the working copy. Register and run the few substantive analyses that could change the story in `_audit/work/analysis/sandbox/`. New source data you fetch goes in `_audit/work/data/raw/<source>/` with its source and retrieval date recorded. A surprising result gets the most scrutiny before it leads anything: rerun it cleanly, look at the raw rows behind it, rule out the obvious artifact. Bugs pose as discoveries. Check the closest prior work when it could change the contribution or its interpretation. Verify the sources you cite.
 
 **6. Prepare the proposal.** Read `references/writing.md` and `references/repository.md`.
 - The updated scientific narrative comes first, because it decides everything else. Write it in the same chain as the narrative you found (known -> tension -> why this study -> pivotal finding -> what it changes), then rank the findings (central, supporting, secondary), state the claim boundaries, and sketch the section storyline. Beside it, write how and why it changed: for each element that moved, the evidence that moved it (a fix, a new analysis, a verified source) and what was promoted, subordinated, or dropped. If the project keeps a narrative file (`project_narrative.md`, `narrative_brief.md`), draft its update in the same format. The rewrite, the recommendations, and the analyses you propose to keep all serve this narrative.
@@ -107,7 +109,7 @@ Nothing in `work/` reaches back into the project, with one exception you choose 
 
 **7. Report and ask.** Write `_audit/REPORT.md` from the template (a delegated agent that cannot write report files returns the full text for the session that launched it to save). Then tell the user, in one message, leading with the science:
 - the updated scientific narrative, stated as the paper would now tell it;
-- how and why it changed from the narrative you found: what moved, and the fix, analysis, or source behind each move;
+- how and why it changed, with a source location for each consequential number or judgment so the researcher can recover it;
 - the verdict, with what you fixed, found, and added, and the reported numbers that changed;
 - your recommendations as a short numbered list of decisions, each with your recommendation, what it changes, and any other decision it depends on (adopting the updated narrative is usually the first).
 
@@ -121,7 +123,7 @@ Ask which to implement. Then stop until the user answers. If no one can answer (
 
 **9. Prove it.** Rerun the pipeline in the project from a clean state and confirm its outputs match the final working-copy run, which after step 8 holds exactly the approved changes; new outputs appear only where you added them. Confirm that raw data and archived files are byte-identical to the start (their hashes against `_audit/MANIFEST.tsv`), and that every other change is either logged or an intended edit. `compare_outputs.py`, and `inventory.py scan --label after` followed by `inventory.py verify --moves archive/file_moves.csv`, can do the mechanical part of these checks. A file you could not check is unchecked, not passed: materialize it and check again, or name it to the user and close only with their agreement. Reread the updated manuscript for hedges and for numbers without a source, and give the updated manuscript, README, and docs a newcomer read (`references/writing.md` section 8).
 
-**10. Record, then erase.** Add a `docs/CHANGELOG.md` entry: what the audit found, what changed and why, what the user declined, and every analysis run during the audit with its result and status (prespecified, exploratory, or added after the data were seen), including those left out of the paper. Then keep the audit's record in `archive/audit_<date>/` (the prior version of every file the implementation edited or removed, checked against its starting hash; the starting manifest and raw-data declarations; the register; the report), note it in `archive/README.md`, and erase `_audit/`. `python3 $S/audit_workspace.py close --root .` does all of this and shows it first; rerun it with `--confirm`. Finish by telling the user what changed, what was verified, and where the record lives.
+**10. Record, then erase.** Add a `docs/CHANGELOG.md` entry: what the audit found, what changed and why, what the user declined, and substantive analyses and observations that affected the interpretation, with their results and status (prespecified, exploratory, or added after the data were seen), including those left out of the paper. Then keep the audit's record in `archive/audit_<date>/` (the prior version of every file the implementation edited or removed, checked against its starting hash; the starting manifest and raw-data declarations; the register; the report), note it in `archive/README.md`, and erase `_audit/`. `python3 $S/audit_workspace.py close --root .` does all of this and shows it first; rerun it with `--confirm`. Finish by telling the user what changed, what was verified, and where the record lives.
 
 ## Rules that do not bend
 
@@ -131,7 +133,7 @@ Ask which to implement. Then stop until the user answers. If no one can answer (
 - **Nothing of uncertain value is deleted.** It is archived with a logged reason. Only OS, editor, and bytecode junk is deleted, and the audit workspace once its content has been implemented, recorded, or archived.
 - **Every move, rename, and removal in the project is logged** in `archive/file_moves.csv`, whether you make it by hand or with `safe_move.py`. Scratch work inside `_audit/work/` needs no log.
 - **No invented numbers, citations, or prespecification.** Every reported number traces to a verified source; every citation was retrieved; analytic history is recorded as it happened.
-- **Selection before results.** Each analysis is registered with its question and decision rule before it runs or is delegated, and its result is recorded whatever it shows.
+- **Substantive new analyses.** Record their question and decision rule before running or delegating them, and retain their results. Describe material findings from first looks as retrospective.
 - **No search for a wanted result.** A result the author or a PI wants is reached only by an honest route (a stated choice with its cost disclosed, a hypothesis tested as one, a construction rule fixed before outcomes are read), never by searching specifications and presenting the winner as data-driven.
 - **Claims of completion rest on commands you ran and read.** A check that could not run is "not checked", never "passed".
 - **Existing packages first.** Standard methods, file handling, plotting and reporting run through established, maintained packages and libraries. Write a custom implementation only for a specific, stated reason (no suitable package exists, or a demonstrated correctness or performance problem), and say why in the code and the report.

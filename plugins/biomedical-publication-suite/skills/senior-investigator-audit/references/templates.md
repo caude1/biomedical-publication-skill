@@ -4,7 +4,7 @@ Formats for the audit's records. During the audit everything lives in `_audit/`.
 
 ## Contents
 
-1. `_audit/register.md`: written before each analysis runs
+1. `_audit/register.md`: substantive analyses and material exploratory observations
 2. `_audit/REPORT.md`: the narrative, the verdict, and the recommendations
 3. `_audit/README.md` status lines
 4. `docs/CHANGELOG.md` entry, written after implementation
@@ -15,7 +15,7 @@ Formats for the audit's records. During the audit everything lives in `_audit/`.
 
 ## 1. `_audit/register.md`
 
-Write each entry before running or delegating the analysis. Fill in the result afterwards, whatever it shows. An entry written after the result was seen is marked retrospective. Verification (reruns, recomputed counts and numbers, re-derivation of the headline, fixes) does not go here.
+Write entries for substantive new analyses before running or delegating them. Fill in the result afterwards, whatever it shows. A preliminary plot or inspection can run directly. If it changes the interpretation, record the result and how it was found, labeled retrospective. Verification (reruns, recomputed counts and numbers, re-derivation of the headline, fixes) does not go here.
 
 Every decision rule names the result that would weaken or overturn the claim, not only the one that would support it. A sensitivity result shows how much the conclusion depends on a choice. It never makes the alternative the new primary analysis by itself: that choice is made on scientific grounds, and if it changes the primary analysis it is a reframing the user decides.
 
@@ -138,7 +138,7 @@ This entry is what survives the workspace, so it carries the honest record: what
   30 days". Adopted at the user's decision.
 - Fixed: duplicated patients removed before the join (N 4,318 -> 4,106; HR 1.57 -> 1.52); immortal time
   removed by starting follow-up at eligibility.
-- Analyses run during the audit, each registered before its result was seen (exploratory; register in
+- Substantive analyses run during the audit, with their actual planned or retrospective status (register in
   archive/audit_<YYYY-MM-DD>/analysis_register.md): A1 exposure at diagnosis (HR 1.49; one sentence in
   Results); A2 landmark analysis (adopted, carries the narrative); A3 negative-control outcome (HR 1.02;
   not reported in the paper).

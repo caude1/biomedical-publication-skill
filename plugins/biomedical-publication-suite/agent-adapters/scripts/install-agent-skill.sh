@@ -4,8 +4,7 @@ set -euo pipefail
 usage() {
   cat <<'USAGE'
 Install or link the Biomedical Publication Suite skills for other local agents.
-Each skill folder in the plugin (the publication suite, the senior
-investigator audit, and readable scientific code) gets its own link.
+Each skill folder in the plugin gets its own link.
 
 Usage:
   install-agent-skill.sh --claude-user

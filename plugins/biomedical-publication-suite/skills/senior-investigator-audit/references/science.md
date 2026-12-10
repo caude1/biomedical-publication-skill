@@ -84,6 +84,8 @@ Earlier agents undersold as often as they erred. Look for:
 
 Each of these can strengthen the paper without a single new model.
 
+Compare the inherited story with the strongest credible alternative. Ask what would change for a knowledgeable reader and whether that answer is already in the outputs. If the alternative depends on unexplained variation, use quick checks in the working copy to see what might account for it. When a substantive analysis earns its place, compare what the explanations predict and register the discriminating comparison before running it. If answering the question requires an unavailable linkage or follow-up, identify the missing evidence and present what the verified results support today. Use scientific-exploration when the task is to choose a new research direction.
+
 ## 5. Extend: where to look
 
 These are places to look, not a checklist. Each lead becomes a candidate only if it passes the earn-its-place test.
@@ -100,7 +102,7 @@ These are places to look, not a checklist. Each lead becomes a candidate only if
 
 ## 6. Choosing what to run
 
-For each candidate, write the earn-its-place statement (question, how the result would change the paper, decision rule), then estimate its cost and the chance its result is informative.
+For each substantive new analysis, write the earn-its-place statement (question, how the result would change the paper, decision rule), then estimate its cost and the chance its result is informative. Quick descriptive checks can help choose that analysis. Record the ones that materially affected the choice or interpretation.
 
 - Rank by how much the result could change the paper, not by ease or by count.
 - Choose the few that fit one story. A good set answers the questions a reader asks in sequence after reading the central finding: Is it real? How big is it? For whom? Why?

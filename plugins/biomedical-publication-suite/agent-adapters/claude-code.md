@@ -1,9 +1,9 @@
 # Claude Code adapter
 
-Point the client's supported skills mechanism to the portable `skills/biomedical-publication-suite` directory under this plugin root. If user-level skill discovery is supported in the installed client, the optional installer can create `~/.claude/skills/biomedical-publication-suite` as an alias:
+Use the plugin installer or point Claude Code's standalone skill loader to the desired folder under `skills/`. For a standalone user-level setup, the optional installer links every suite skill under `~/.claude/skills/`:
 
 ```bash
 bash agent-adapters/scripts/install-agent-skill.sh --claude-user
 ```
 
-Run from the plugin root. Verify actual client discovery. Follow the canonical SKILL.md and load only relevant references; do not paste the full reference library into a global instruction file.
+Run from the plugin root. Verify that the client lists the intended skills. Use the [skill entrypoints](README.md) and their relevant references so the instructions load only when needed.

@@ -1,0 +1,17 @@
+# Design decisions from the CLI consultation
+
+December 10, 2026. Claude Code and Antigravity's Neon Orchestrator each received the same public, synthetic-only design brief in separate CLI sessions. Each then received a faithful summary of the other's proposal and responded independently. A final exchange checked the resulting decisions. The agents agreed on the design after refining the language about analytic status and harms. The final workflow and tests were implemented in this suite.
+
+| Issue | Proposals in the first round | Agreed implementation |
+|---|---|---|
+| Where this principle belongs | Both wanted a new companion. Claude leaned toward author notes for reframing, and Antigravity proposed checks after drafting and reproduction. | A short stand-alone skill handles open questions. Publication, audit, and analysis code apply their own version of the principle directly. There are no mandatory extra review stages. |
+| Degree of initiative | Both proposed additional approval at points. Claude's first proposal restricted new audit probes. Antigravity's first proposal restricted implementing exploratory reframing in drafts. | A substantial authorized revision can take a stronger evidence-supported frame, with the reason visible to the author. Auditors can run an authorized, registered check in their existing working copy. The study's primary analysis and implementation decisions remain governed by the user's request and the audit workflow. |
+| How to investigate | Both started with numerical rival quotas and fixed records. | Use genuinely distinct explanations when the difference matters and record how a probe would distinguish them before seeing the result. Reuse notes and name the missing measurement when the available evidence cannot decide. |
+| Reframing and honest reporting | Both flagged the danger of an apparent post hoc finding becoming more certain as its prose grows more prominent. | Carry the actual primary result, material null, contrary, and harms findings, and analytic status into the reframed paper. Name a material change of frame in the existing revision summary. |
+| Evaluation | Both initially proposed fixed multi-task shipping thresholds. | Inspect what readers found, what changed after new evidence, and whether scope or status drifted. Use a paired synthetic exercise and focused scope checks. Keep conclusions within the tested cases. |
+
+All proposals used generalized methods and fictional clinical or health-services examples. The observed agreements are design input. See the [behavioral pilot](RESULTS.md) for tests of actual deliverables.
+
+## Follow-up on freedom to explore
+
+The user asked for less defensive, procedural behavior during early research. In a fourth round, both agents independently recommended giving explicit permission to follow hunches, make rough plots and tables, and inspect surprises before requiring a formal test. Both warned that a selected subgroup result can acquire misplaced certainty when it becomes a manuscript claim. They agreed in the final exchange on three changes: an informal first look that can start immediately, a short record when that work changes the interpretation, and stronger provenance when a result supports a consequential decision or outward-facing claim. The revised audit register covers substantive new analyses and material observations. The human researcher owns the final scientific judgment.

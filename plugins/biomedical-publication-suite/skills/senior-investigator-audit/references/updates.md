@@ -1,6 +1,6 @@
 # Updates
 
-The plugin's skills (biomedical-publication-suite, senior-investigator-audit, and readable-scientific-code) share one version number and one weekly update check. Run `scripts/check_update.py` from the skill in use once per session, as its SKILL.md says, and respond to what it prints.
+The four plugin skills share one version number and one weekly update check. Run `scripts/check_update.py` from the skill in use once per session, as its SKILL.md says, and respond to what it prints. If the user installed folders directly, the release archive contains both new and changed skill folders.
 
 - **`UPDATE AVAILABLE: …`** A newer version is published. Tell the user in one or two sentences and show the commands it printed, offering to run them. Run them only on the user's yes. When they finish, run the same script with `--whats-new` and give the user the after-update message described below. Then say that the new version takes effect after Claude Code restarts or in a new Codex session, and continue with the task.
 - **`UPDATED: …`** The skills were updated since they were last used, whether by the user, by automatic updates, or by the steps above. Unless the output says the changes were already shown, give the user the after-update message. Then continue with the task.

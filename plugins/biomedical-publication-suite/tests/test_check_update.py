@@ -125,6 +125,7 @@ class UpdateCheckTests(unittest.TestCase):
         self.assertIn("claude plugin update", " ".join(cu.update_instructions("claude")))
         self.assertIn("codex plugin marketplace upgrade", " ".join(cu.update_instructions("codex")))
         self.assertIn(".zip", " ".join(cu.update_instructions("folder")))
+        self.assertIn("add any new skills", " ".join(cu.update_instructions("folder")))
 
 
     # After an update: what changed, once.
@@ -210,10 +211,18 @@ class UpdateCheckTests(unittest.TestCase):
 
     def test_every_skill_carries_the_same_update_files(self):
         skills = SCRIPT.parents[2]
-        for rel in ["scripts/check_update.py", "references/updates.md", "VERSION"]:
-            copies = {p.parent.name if rel == "VERSION" else p.parents[1].name: p.read_bytes()
-                      for p in skills.glob(f"*/{rel}")}
-            self.assertGreaterEqual(len(copies), 3, rel)
+        expected = {
+            "biomedical-publication-suite",
+            "readable-scientific-code",
+            "scientific-exploration",
+            "senior-investigator-audit",
+        }
+        for rel in ["scripts/check_update.py", "references/updates.md", "VERSION", "LICENSE.txt"]:
+            copies = {
+                path.relative_to(skills).parts[0]: path.read_bytes()
+                for path in skills.glob(f"*/{rel}")
+            }
+            self.assertTrue(expected.issubset(copies), f"{rel}: missing {expected - copies.keys()}")
             self.assertEqual(len(set(copies.values())), 1, rel)
 
 

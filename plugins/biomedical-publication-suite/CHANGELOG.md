@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.1 (2026-12-10)
+
+Drafting and revision now include a final check for repeated sentence openings within and across nearby paragraphs. Recast echoes that distract the reader and keep parallel phrasing that makes a comparison clearer.
+
 ## 1.9.0 (2026-12-10)
 
 Develop the most consequential scientific argument the findings can illuminate. Connect results across outcomes, time, populations, and related literature. Report measured results precisely and give promising explanations room in the Discussion, with their actual status clear. A meaningful clinical or descriptive insight can carry the paper on its own. Methods and lessons-learned articles remain available when requested.

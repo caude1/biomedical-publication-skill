@@ -60,6 +60,8 @@ Define a term where it first matters. Make the comparator, denominator, time hor
 
 ## Read what the reader will receive
 
+Before delivering drafted or revised prose, check for repeated opening words or phrases in consecutive sentences, elsewhere in the same paragraph, and across adjacent paragraphs. Recast distracting repeats and keep deliberate parallel phrasing that clarifies a comparison. [Prose register](references/prose-register.md#how-to-run-the-review)
+
 Read the draft for scientific logic and prose using the [editorial reading guide](references/manuscript-voice.md). For near-final manuscripts, figures and other substantial publication artifacts, run [multi-round cold reads](references/cold-reader-rounds.md) by default. Give fresh subagents that know nothing about the project the actual draft or rendered figure, each reading from a different perspective. Weigh their interpretations and suggestions against the sources, adopt what makes the work more correct or clearer, and give the revised version to new readers. Their feedback is input to judge. A suggestion that would only add length, hedging, or defensive caveats can be declined. Report what the readers actually inspected, the changes that mattered, and any declined suggestion the author may want to reconsider. Follow explicit limits on review, edits, and sharing.
 
 Use existing project records. The [schemas](references/schemas.md) and [mechanical checks](references/tool-contracts.md) are optional when several sources or versions must be reconciled. A short edit can be checked by direct comparison. No script can certify citation support, prose quality, or submission readiness.

@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.10.0 (2026-12-12)
+
+All four skills now look for consequential comparisons, unused information and simpler approaches during ordinary assignments. The agent follows leads within the scope of the work. It can recognize when an existing paper is ready, when a stronger question is within reach, or when further investment has little scientific upside.
+
+For major project decisions, the coordinator recovers the intent behind earlier decisions across accessible conversations. An optional read-only local finder locates candidate transcripts by project name and aliases. Independent investigators and cold readers get fresh views of the evidence.
+
+**How to use it**
+
+- “Make this figure easier to understand.”
+- “Clean up this notebook and preserve the analysis.”
+- “Help me decide what to do with this study next.”
+
 ## 1.9.1 (2026-12-10)
 
 Drafting and revision now include a final check for repeated sentence openings within and across nearby paragraphs. Recast echoes that distract the reader and keep parallel phrasing that makes a comparison clearer.

@@ -1,6 +1,6 @@
 {
   "name": "biomedical-publication-suite",
-  "version": "1.9.1",
+  "version": "1.10.0",
   "description": "Four biomedical research skills for scientific exploration, manuscript writing, senior-investigator project audits, and readable scientific code.",
   "author": {
     "name": "caude1"
@@ -9,7 +9,7 @@
   "interface": {
     "displayName": "Biomedical Publication Suite",
     "shortDescription": "Explore, write, audit, and code biomedical research.",
-    "longDescription": "Scientific Exploration finds consequential research questions, develops competing explanations, and chooses informative probes. Biomedical Publication Suite finds the strongest supported contribution and develops manuscripts, figures, supplements, and reviewer responses. Senior Investigator Audit reproduces the analysis, verifies its claims, and proposes improvements. Readable Scientific Code makes analyses easier to follow and reproduce.",
+    "longDescription": "Across routine tasks, the skills notice overlooked comparisons and revisit project decisions when the evidence changes. Scientific Exploration finds consequential research questions, develops competing explanations, and chooses informative probes. Biomedical Publication Suite finds the strongest supported contribution and develops manuscripts, figures, supplements, and reviewer responses. Senior Investigator Audit reproduces the analysis, verifies its claims, and proposes improvements. Readable Scientific Code makes analyses easier to follow and reproduce.",
     "developerName": "caude1",
     "category": "Research",
     "capabilities": [

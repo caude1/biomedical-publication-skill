@@ -19,7 +19,7 @@ The `tests` workflow fails a pull request whose skill changes keep the old versi
 
 ## The skills share files
 
-The plugin ships four skills (`biomedical-publication-suite`, `senior-investigator-audit`, `readable-scientific-code`, and `scientific-exploration`). Each carries identical copies of `scripts/check_update.py`, `references/updates.md`, `VERSION`, and `LICENSE.txt` and works on its own. Change the copy in `biomedical-publication-suite` and copy it to the others. The validator checks that each skill is present and the shared files agree.
+The plugin ships four skills (`biomedical-publication-suite`, `senior-investigator-audit`, `readable-scientific-code`, and `scientific-exploration`). Each works on its own and carries the shared files listed in `SHARED` in `scripts/validate_suite.py`, including the scientific judgment guides and transcript finder. Change the copy in `biomedical-publication-suite` and copy it to the others. The validator checks that each skill is present and the shared files agree.
 
 ## Content rules
 

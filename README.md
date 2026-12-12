@@ -9,6 +9,8 @@ Biomedical Publication Suite is a plugin of four Agent Skills for biomedical res
 - **readable-scientific-code** writes and simplifies analysis code (notebooks first, then scripts where they fit) that its readers can follow, explain, and reproduce, without changing results.
 - **scientific-exploration** finds consequential questions, develops competing explanations, and chooses a small informative probe or identifies the decisive data to obtain.
 
+A routine edit can reveal a better scientific question. Each skill [follows those leads within the assignment](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/independent-scientific-judgment.md). For decisions about a project's direction, the coordinator [recovers the original discussions across accessible agents](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/investigator-intent-and-project-history.md) and [weighs the scientific return from further work](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/first-principles-research-review.md). An optional local transcript finder uses ripgrep and zstd for compressed records. It lists candidate paths and search gaps.
+
 The skills use established packages and libraries by default and write custom code only for a stated reason.
 
 It is built for real research projects with figures, tables, model outputs, notes, partial drafts, reviewer comments, journal instructions, and messy intermediate files. The goal is not to summarize everything in the folder. The goal is to help the agent write like a careful biomedical author: clear, accurate, confident where the evidence supports confidence, and honest about what still needs author review.

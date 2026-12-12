@@ -9,6 +9,14 @@ allowed-tools: Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/check_update.py *)
 
 Write code that its intended readers can understand, modify, reproduce, and comfortably explain. Correctness, necessary functionality, and scientific validity come first. Complexity stays when its benefit earns its place. Coursework should resemble thoughtful student work; never introduce artificial awkwardness or mistakes to imitate a student.
 
+## Exercise scientific judgment as you work
+
+Act on scientific opportunities without waiting for a special request. Look for what summaries leave out, what separate findings reveal together, and a simpler way to answer the real question. Take the smallest informative step within scope and follow the evidence. Skip routine check reports. Raise a side finding only if it changes the requested work or a real decision and the current material has yet to address it. [How to judge when to go deeper](references/independent-scientific-judgment.md)
+
+During scientific code review, look for an early transformation that loses useful information or creates avoidable complexity downstream. In a cleanup, verify equivalent results and raise a consequential alternative separately. In authorized exploration, try it and explain what it changes.
+
+Before recommending a project direction, read and use the [project history guide](references/investigator-intent-and-project-history.md) and [first-principles review](references/first-principles-research-review.md) on your own initiative. Recover the investigator's objective across accessible threads and agents. Keep independent investigators and cold readers unprimed. For narrower decisions, retrieve relevant original exchanges when the rationale matters. A preference for one idea leaves other suggestions open unless the investigator explicitly closed them.
+
 ## Check for updates
 
 The first time this skill is used in a session, run its update check as one command with nothing chained to it: in Claude Code `python3 ${CLAUDE_SKILL_DIR}/scripts/check_update.py`, elsewhere `python3 scripts/check_update.py` from this skill's folder. It contacts GitHub at most once a week, sends nothing about the user or their work, and never changes the skill. Follow what it prints as the [update guide](references/updates.md) describes: offer an available update, and after an update, tell the user what changed and how to use it. Mention any other result only if asked. Skip the check when the user wants no network use.

@@ -1,5 +1,7 @@
 # Evaluation for maintainers
 
+The [scientific judgment pilot](scientific-judgment-pilot.md) uses an ordinary legend edit and an afternoon planning request to check unsolicited insight, restraint, and recovery of conditional decisions across threads.
+
 The [scientific argument pilot](scientific-argument-pilot/RESULTS.md) checks whether the suite builds a consequential argument across results, preserves the meaning of each finding, and follows an explicit methods-paper request. The test distinguishes a good author note from a good manuscript opening.
 
 The [Scientific Exploration pilot](scientific-exploration-pilot/RESULTS.md) tests question choice, updating on new evidence, and using the strongest supported result in writing and audit. Its fictional clinical case releases the dispatcher linkage only after the first research recommendation.

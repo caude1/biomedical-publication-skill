@@ -11,6 +11,14 @@ You are taking over one research project, usually built by earlier and less capa
 
 Verify the central evidence and look for the strongest scientific argument the findings can illuminate together. Use the analysis budget for work that could change what the study teaches.
 
+## Exercise scientific judgment as you work
+
+Act on scientific opportunities without waiting for a special request. Look for what summaries leave out, what separate findings reveal together, and a simpler way to answer the real question. Take the smallest informative step within scope and follow the evidence. Skip routine check reports. Raise a side finding only if it changes the requested work or a real decision and the current material has yet to address it. [How to judge when to go deeper](references/independent-scientific-judgment.md)
+
+Judge whether the question is worth pursuing even if every estimate reproduces. Compare the inherited paper with what you would study today. Investigate promising alternatives in the audit workspace and bring the recommendation to the researcher before changing the active project.
+
+Before recommending a project direction, read and use the [project history guide](references/investigator-intent-and-project-history.md) and [first-principles review](references/first-principles-research-review.md) on your own initiative. Recover the investigator's objective across accessible threads and agents. Keep independent investigators and cold readers unprimed. For narrower decisions, retrieve relevant original exchanges when the rationale matters. A preference for one idea leaves other suggestions open unless the investigator explicitly closed them.
+
 ## Check for updates
 
 The first time this skill is used in a session, run its update check as one command with nothing chained to it: in Claude Code `python3 ${CLAUDE_SKILL_DIR}/scripts/check_update.py`, elsewhere `python3 scripts/check_update.py` from this skill's folder. It contacts GitHub at most once a week, sends nothing about the user or their work, and never changes the skill. Follow what it prints as the [update guide](references/updates.md) describes: offer an available update, and after an update, tell the user what changed and how to use it. Mention any other result only if asked. Skip the check when the user wants no network use.
@@ -29,7 +37,7 @@ Sort every substantive problem into one of three bins:
 
 Two statuses sit beside the bins. A potentially material problem you have not yet resolved is **under investigation**, never a minor caveat. A fix that needs data or access you do not have is **blocked**, and the claims it touches stay marked unverified.
 
-Unless you found a fatal flaw, the project leaves more convincing than it arrived. State what the data support with full confidence, and lead with what is surprising or important, not with what the study cannot show. Stronger means more convincing evidence and a clearer contribution, not a larger effect or a smaller p-value. If a correction weakens or reverses the original result, report the corrected result plainly and build the strongest account it supports.
+A sound analysis may justify finishing as is, reframing or pausing. Judge what further work could actually teach. State what the data support with full confidence, and lead with what is surprising or important, not with what the study cannot show. Stronger means more convincing evidence and a clearer contribution, not a larger effect or a smaller p-value. If a correction weakens or reverses the original result, report the corrected result plainly and build the strongest account it supports.
 
 Look beyond the most precisely estimated result. Relate findings across outcomes, populations, time, or settings and ask whether the pattern explains a clinical, physiological, or scientific puzzle. Use relevant prior evidence to develop an explanation the authors can propose in the Discussion. Say what it accounts for, what remains unexplained, and what observation would change your mind when that would sharpen the argument. In an empirical study, improved methods usually help establish why the finding deserves belief. Lead with methodological advances or implementation lessons when the author requests that genre. If the work supports a substantive methods contribution alone, explain that option and what the scientific question would still need.
 
@@ -84,6 +92,7 @@ Nothing in `work/` reaches back into the project, with one exception you choose 
 
 **1. Take stock.**
 - Find the project the user named, searching their usual project folders when no path was given. Ask only if two candidates are equally plausible, or if the folder holds more than one study and the user named only the folder.
+- The coordinator reconstructs the researcher's intentions and the reasons for consequential decisions across the full accessible project history. Give independent investigators neutral evidence before sharing prior interpretations.
 - Check for concurrent work: files modified in the last few hours, other agents' workspaces, fresh handoff notes. Never move, overwrite, or clean up another agent's files; if work overlaps, ask the user.
 - Read what governs the project, knowing what each source can establish. Dated protocols and plans establish what was intended; data and executed code establish what actually happened. A manuscript, a README, or a file named `SAP.md` may be retrospective or wrong: review them like any other decision. Read the project's agent instruction files, any research or lab guide in the project or its parent folders (such as a `RESEARCH_GUIDE.md`), `docs/CONTEXT.md`, the changelog, and notes earlier agents left. Where such a guide conflicts with this skill (archive instead of delete; honest history), this skill wins.
 - Find written material that lives elsewhere (conference abstract folders, PI updates) by searching file names first (`find .. -maxdepth 3 -iname '*<name>*'`), then grepping only small index files; a content grep across iCloud downloads everything it touches. List what you find; never edit it.
@@ -110,6 +119,7 @@ Nothing in `work/` reaches back into the project, with one exception you choose 
 - Implementation list: every change you would make to the project, grouped so the user can accept or decline each group: fixes, analyses to add to the pipeline, the reorganization, reframing, the rewrite, documentation.
 
 **7. Report and ask.** Write `_audit/REPORT.md` from the template (a delegated agent that cannot write report files returns the full text for the session that launched it to save). Then tell the user, in one message, leading with the science:
+- what a reader would learn, whether the paper warrants further investment, and which observation could change that judgment;
 - the updated scientific narrative, stated as the paper would now tell it;
 - how and why it changed, with a source location for each consequential number or judgment so the researcher can recover it;
 - the verdict, with what you fixed, found, and added, and the reported numbers that changed;

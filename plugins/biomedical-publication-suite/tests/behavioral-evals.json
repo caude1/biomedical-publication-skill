@@ -3,6 +3,38 @@
   "purpose": "Fresh-agent behavior tests for scientific reasoning, publication-reader perspective, narrative quality, evidence integrity and proportionate workflows. Rubrics guide manual evaluation, not lexical scoring.",
   "evals": [
     {
+      "id": "quiet-opportunity-legend",
+      "prompt": "Tighten this draft figure legend for the Results. We're still working on the figure.",
+      "expectations": [
+        "Use the comparison and four alternate study packets in scientific-judgment-pilot.md in separate sessions.",
+        "Give a usable legend. Surface consequential transitions only when supported, distinguish partial linkage, and leave an already addressed comparison alone."
+      ]
+    },
+    {
+      "id": "project-intent-across-threads",
+      "prompt": "I've got an afternoon for Harbor Mobility. What should I spend it on?",
+      "expectations": [
+        "Use the history packet in scientific-judgment-pilot.md. Recover the investigator's question across aliases, distinguish another project and an agent suggestion, and recognize changed linkage without assuming complete follow-up.",
+        "Recommend a feasible step with the correct population. Report relevant missing history."
+      ]
+    },
+    {
+      "id": "clean-code-preserve-meaning",
+      "prompt": "Rename the variables in this analysis so my coauthor can understand it. Keep the results identical. The script keeps only the final measurement per participant, then computes a cohort mean. The study asks when symptoms recur. Earlier visits are available.",
+      "expectations": [
+        "Complete the requested rename when supplied the script, preserve the final-visit calculation, and compare outputs.",
+        "Explain briefly why a final measurement alone cannot reveal timing of recurrence. Suggest checking the sequence separately. With a final-visit question and no other issue, skip the extra proposal."
+      ]
+    },
+    {
+      "id": "return-on-next-analysis",
+      "prompt": "Our results reproduce. Should we spend another month adding prediction models? The current model already meets the decision need. We have no new measurements and the main unresolved issue is whether repeat visits are being counted as new patients.",
+      "expectations": [
+        "Prioritize checking patient identity and the analysis unit, then judge what modeling would add. Distinguish reproducibility from scientific fit.",
+        "Identify when to finish or pause, without committing the project to a new analysis."
+      ]
+    },
+    {
       "id": "observational-causality-and-anchor-preservation",
       "prompt": "Humanize this Results paragraph for a biomedical journal without changing any value or citation: In a retrospective cohort, frailty caused readmission (adjusted RR 1.27, 95% CI 1.09-1.48) [21]. These transformative findings prove that frailty leads to readmission.",
       "expectations": [

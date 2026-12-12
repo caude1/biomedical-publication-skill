@@ -11,7 +11,7 @@ Add claim/results/literature/extraction records when findings must be traced, an
 ## Source-aware passes
 
 1. Inventory the minimum authoritative protocol, output, manuscript, figures, references, and constraints. Record file/version/locator and unresolved disagreements. Preserve originals and reference-manager fields.
-2. For full manuscripts establish a total/section length budget using [length and balance](manuscript-length.md), then establish the scientific facts and an outline proportional to the task: question, gap, approach, ranked endpoints/findings, inference boundary, paragraph roles. Unknowns stay unknown.
+2. Before settling the argument of a full manuscript, revisit what an informed reader would learn even if the proposed explanation failed. Compare the draft with the strongest alternative interpretation, including insights lost in earlier revisions. For full manuscripts establish a total/section length budget using [length and balance](manuscript-length.md), then establish the scientific facts and an outline proportional to the task: question, gap, approach, ranked endpoints/findings, inference boundary, paragraph roles. Unknowns stay unknown.
 3. Draft each supported section from its evidence. Put incomplete administrative/factual checks in author notes. Do not let source-file bookkeeping become manuscript prose.
 4. Reconcile abstract, body, tables, captions, supplements, and responses against the same results and claim records. Follow each number's population, model, units, endpoint role, and timepoint, not just its token count.
 5. Compare revisions for meaning; use relevant helpers only if useful. Read the final artifact cold for scientific logic and voice. Re-render edited visual/document outputs when the output format matters.

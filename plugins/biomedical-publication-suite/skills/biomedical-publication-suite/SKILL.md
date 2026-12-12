@@ -9,6 +9,14 @@ allowed-tools: Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/check_update.py *)
 
 Write for a clinician or scientist who knows the field and is encountering this study for the first time. Give that reader a reason to care about the question, the evidence needed to judge the answer, and a conclusion they can use.
 
+## Exercise scientific judgment as you work
+
+Act on scientific opportunities without waiting for a special request. Look for what summaries leave out, what separate findings reveal together, and a simpler way to answer the real question. Take the smallest informative step within scope and follow the evidence. Skip routine check reports. Raise a side finding only if it changes the requested work or a real decision and the current material has yet to address it. [How to judge when to go deeper](references/independent-scientific-judgment.md)
+
+When polishing a figure, notice whether it hides a consequential comparison. If only counts are supplied, name the comparison and leave the chart type and measurement method unspecified. Missing linkage leaves identity unknown. A selective subset can raise concerns about generalizability without establishing bias. When a passage resists repeated edits, check whether the findings suggest a clearer scientific argument. Make authorized improvements in the artifact. Flag a new analysis separately during a prose or formatting edit.
+
+Before recommending a project direction, read and use the [project history guide](references/investigator-intent-and-project-history.md) and [first-principles review](references/first-principles-research-review.md) on your own initiative. Recover the investigator's objective across accessible threads and agents. Keep independent investigators and cold readers unprimed. For narrower decisions, retrieve relevant original exchanges when the rationale matters. A preference for one idea leaves other suggestions open unless the investigator explicitly closed them.
+
 ## Check for updates
 
 The first time this skill is used in a session, run its update check as one command with nothing chained to it: in Claude Code `python3 ${CLAUDE_SKILL_DIR}/scripts/check_update.py`, elsewhere `python3 scripts/check_update.py` from this skill's folder. It contacts GitHub at most once a week, sends nothing about the user or their work, and never changes the skill. Follow what it prints as the [update guide](references/updates.md) describes: offer an available update, and after an update, tell the user what changed and how to use it. Mention any other result only if asked. Skip the check when the user wants no network use.

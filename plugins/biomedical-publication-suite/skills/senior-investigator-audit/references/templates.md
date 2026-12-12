@@ -80,7 +80,7 @@ comes first.
 6. Documentation: README, docs/, agent instructions.
 
 ## Scientific review
-Question and framing, design and data, the reader's first objection and how the work now answers it.
+Explain what the investigator wants to learn and what the study actually measures. Distinguish reproduction, implementation accuracy, fit to the question and support for the interpretation. Judge the contribution against the best alternative and explain what further investment could change.
 
 | Decision | What was done | Verdict | Better alternative (if clearly better) | Action | Rationale |
 |---|---|---|---|---|---|

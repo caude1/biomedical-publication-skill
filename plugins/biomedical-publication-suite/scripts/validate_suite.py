@@ -17,7 +17,13 @@ REQUIRED_SKILLS = {
     'senior-investigator-audit',
 }
 # Files every skill in the plugin carries an identical copy of, so each skill also works on its own.
-SHARED=['scripts/check_update.py','references/updates.md','VERSION','LICENSE.txt']
+SHARED = [
+    'scripts/check_update.py', 'references/updates.md', 'VERSION', 'LICENSE.txt',
+    'references/independent-scientific-judgment.md',
+    'references/investigator-intent-and-project-history.md',
+    'references/first-principles-research-review.md',
+    'scripts/find_project_history.py',
+]
 
 
 def skill_dirs(root: Path) -> list[Path]:
@@ -35,6 +41,9 @@ def check_skill(skill: Path, errors: list[str]) -> None:
     if len(core.splitlines())>500: errors.append(f'{skill.name}: entrypoint exceeds 500 lines; review disclosure structure')
     if not (skill/'agents/openai.yaml').is_file(): errors.append(f'Missing skills/{skill.name}/agents/openai.yaml')
     if 'scripts/check_update.py' not in core: errors.append(f'{skill.name}: SKILL.md does not run the update check')
+    for guide in SHARED:
+        if guide.startswith('references/') and guide not in core:
+            errors.append(f'{skill.name}: entry point does not link to {guide}')
     # Every reference must be reachable from the entry file or another reference, by link or by path.
     refs=set((skill/'references').glob('*.md'))
     texts=[core,*(r.read_text() for r in refs)]

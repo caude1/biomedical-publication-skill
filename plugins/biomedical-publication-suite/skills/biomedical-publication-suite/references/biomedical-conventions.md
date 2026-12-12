@@ -26,7 +26,7 @@ The wording of an effect is a scientific choice, and the same estimate can read 
 - Keep the number of decimals consistent within a measure and no finer than the measurement.
 - Say what each P value tests when it is not a simple comparison with the reference group: "P for difference", "P for trend", "P for interaction".
 - Report every level of a graded comparison with its interval, not only the levels that reached significance.
-- Give a number that could look arbitrary its origin where it first appears: the derivation of a cutoff, the reason for a study period, the rule that produced a count ("the 30 clinics that accept direct referrals").
+- Explain consequential cutoffs, periods and selection rules when the reader needs their basis to assess or reproduce the study. [Reader clarity](reader-friction.md)
 - Recast a sentence so that it does not open with a numeral.
 
 ## Units and measurement

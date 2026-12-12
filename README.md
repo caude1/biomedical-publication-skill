@@ -9,6 +9,8 @@ Biomedical Publication Suite is a plugin of four Agent Skills for biomedical res
 - **readable-scientific-code** writes and simplifies analysis code (notebooks first, then scripts where they fit) that its readers can follow, explain, and reproduce, without changing results.
 - **scientific-exploration** finds consequential questions, develops competing explanations, and chooses a small informative probe or identifies the decisive data to obtain.
 
+See how the suite [tests what a reader understands](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/reader-friction.md), [chooses a figure by the comparison it reveals](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/scientific-figure-conception.md), and [follows scientific disagreements beyond saved papers](plugins/biomedical-publication-suite/skills/scientific-exploration/references/exploratory-literature-discovery.md). Zotero is optional. Its notes and annotations can lead back to the original evidence.
+
 A routine edit can reveal a better scientific question. Each skill [follows those leads within the assignment](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/independent-scientific-judgment.md). For decisions about a project's direction, the coordinator [recovers the original discussions across accessible agents](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/investigator-intent-and-project-history.md) and [weighs the scientific return from further work](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/first-principles-research-review.md). An optional local transcript finder uses ripgrep and zstd for compressed records. It lists candidate paths and search gaps.
 
 The skills use established packages and libraries by default and write custom code only for a stated reason.
@@ -370,7 +372,7 @@ $biomedical-publication-suite
 
 Read this manuscript as a clinician who has never seen the project. Mark every place where that reader would stop to ask what something means, why we did it, or what a phrase refers to, and every number or rule that could look arbitrary.
 
-Fix each one with the shortest change that removes the question. Give choices their reasons from the study record, and ask me where the record has none. Move defensive asides to the Limitations or cut them, but keep every step that changed the data or the analysis in the Methods. Keep confirm-only robustness analyses out of the main text, and do not add hedges. Then list the substantive changes.
+Repair the earliest misleading phrase. Explain consequential choices from the study record, remove defenses left over from drafting, and keep any restriction the reader needs to interpret the result. Preserve required methods and report substantive changes.
 ```
 
 ### 15. Audit A Research Project
@@ -418,7 +420,7 @@ Many manuscript-writing prompts produce a project memo: a chronological summary 
 The skill emphasizes:
 
 - the final scientific logic, not the research timeline;
-- prose a reader with no context can follow on one pass, with every choice that could look arbitrary given its reason;
+- prose that gives first-time readers the basis for consequential choices and the information needed to interpret each finding,
 - an audit that verifies the analysis before polishing the paper, and changes nothing until you approve;
 - established packages and libraries rather than hand-written replacements;
 - the strongest accurate finding, not every available output;

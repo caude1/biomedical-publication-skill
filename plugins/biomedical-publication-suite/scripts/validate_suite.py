@@ -20,6 +20,7 @@ REQUIRED_SKILLS = {
 SHARED = [
     'scripts/check_update.py', 'references/updates.md', 'VERSION', 'LICENSE.txt',
     'references/independent-scientific-judgment.md',
+    'references/exploratory-literature-discovery.md',
     'references/investigator-intent-and-project-history.md',
     'references/first-principles-research-review.md',
     'scripts/find_project_history.py',

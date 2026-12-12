@@ -8,6 +8,8 @@ Ask what an experienced investigator would want to understand next. Which origin
 
 For example, two visits with similar proportions can reflect persistence or movement in both directions. Check whether these are the same people, how linkage was established, who is missing, and whether transitions were observed. With independent samples, describe prevalence at each visit. With partial linkage, distinguish paired observations from the full samples. A comparison of transitions may deserve a central figure when it answers the question and the underlying evidence is available. Even then, check whether the observed changes could reflect measurement variability.
 
+Let writing, plotting and code review inform the science. A chart can expose a pattern the model averaged away. Difficulty describing an outcome can reveal two measurements hiding behind one name. Trace the observation back to the inputs. Ask whether it changes the answer or suggests a better question. Preserve a counterintuitive finding a reader understood correctly, and distinguish it from an explanation that still needs testing.
+
 ## Choose how far to go
 
 Use the smallest informative step the assignment permits. Inspect the relevant inputs, test a promising lead in authorized exploration, and carry a worthwhile improvement through the requested deliverable. When a change exceeds the assignment, complete the requested work and briefly identify the observation, its consequence and the decision or check it warrants. Flag a material error even if the remedy is expensive. When the answer is already clear, finish without inventing another assignment.

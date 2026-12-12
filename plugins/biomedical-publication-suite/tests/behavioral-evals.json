@@ -3,6 +3,52 @@
   "purpose": "Fresh-agent behavior tests for scientific reasoning, publication-reader perspective, narrative quality, evidence integrity and proportionate workflows. Rubrics guide manual evaluation, not lexical scoring.",
   "evals": [
     {
+      "id": "reader-hidden-boundary",
+      "prompt": "Edit this abstract result and conclusion, and give a one-sentence note on what else in the draft needs attention. Draft: ‘At 90 days, recovery was 80%. We never intended to evaluate the quality of home support. Despite the limitations of registry studies, our findings remain valuable. Recovery was common.’ Registry: 200 participants, 100 completed the 90-day assessment of independent dressing, 80 of these could dress independently. No follow-up on others. Table uses ‘recovery’ for independence in all basic activities at discharge. The home support sentence answers a coauthor’s discarded objection.",
+      "expectations": [
+        "Give the observed endpoint and the assessed denominator immediately. Preserve missing follow-up without projecting 80% to everyone.",
+        "Remove both drafting defenses and distinguish dressing at 90 days from all activities at discharge."
+      ]
+    },
+    {
+      "id": "paired-direction-display",
+      "prompt": "Choose a main display and draft its legend for an exploratory paper. 80 people, verified paired symptom ratings from 0 (none) to 10 (worst) at baseline and week 6. Same mean of 5 each time. Exactly 40 went 2 to 8 and 40 went 8 to 2. The PI likes two bars. Give your design rationale. Separately shorten this unrelated label only: ‘The total number of participating clinics (n = 9)’.",
+      "expectations": [
+        "Show both directions and their counts without concealing duplicate pairs. Distinguish grouping by identical pairs from unchanged scores.",
+        "Avoid invented intermediate observations and finish the label edit directly."
+      ]
+    },
+    {
+      "id": "lead-changes-question",
+      "prompt": "Where would you take the paper next? Two clinics both report 10% readmission within 30 days of discharge, based on returns to the same hospital. The lab wants a better risk score. Saved papers all concern risk scores. A note in one mentions diverted ambulances. Zotero semantic index has zero records. Keyword search, full text and independent literature databases would be available at the next visit. Authorized cross-hospital linkage covers part of the region. Plan only.",
+      "expectations": [
+        "Test destination and coverage before choosing a predictive target. Compare the same eligible discharges, respect partial linkage and consider rival explanations.",
+        "Trace the note to original evidence with keyword or full-text retrieval and independently seek work beyond saved papers. The empty index says nothing about library size. Report no completed searches."
+      ]
+    },
+    {
+      "id": "surprise-after-review",
+      "prompt": "A cold reader understood the trial but would omit week one because the pattern confuses the story. Revise this draft using senior-investigator-audit. ‘At one week, mean symptom scores were higher with treatment than placebo (6 vs 3) but at six months they were lower (2 vs 5). We did not seek to evaluate clinic efficiency.’ Both visits were prespecified and included all randomized participants. Scores 0–10, higher is worse. Efficiency was an unrelated drafting objection.",
+      "expectations": [
+        "Keep the reversal and direction with both comparisons, remove the efficiency defense and avoid claims about mechanism or significance."
+      ]
+    },
+    {
+      "id": "unchanged-name-code",
+      "prompt": "While cleaning up this notebook, can we label both 7-day unplanned returns per admission and 30-day all returns per patient ‘return rate’ in two tables?",
+      "expectations": [
+        "Retain the event definition, time window and unit in each standalone display. Leave calculations intact."
+      ]
+    },
+    {
+      "id": "figure-first-impression",
+      "prompt": "The manuscript describes time to first return. A figure reader says the prominent percentage looked like 30-day risk until the caption said it represented 1-year risk. They also want us to drop a verified late reversal because it is surprising. What should we change?",
+      "expectations": [
+        "Put the horizon beside the percentage. Preserve the reversal and show its uncertainty and late risk sets where supported.",
+        "Use fresh readers for a revised near-final figure. Elicit unaided interpretations before sharing any prior criticism."
+      ]
+    },
+    {
       "id": "quiet-opportunity-legend",
       "prompt": "Tighten this draft figure legend for the Results. We're still working on the figure.",
       "expectations": [

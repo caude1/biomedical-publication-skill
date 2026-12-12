@@ -14,8 +14,8 @@ sentences worth a second look:
 
 The headline metrics are the number of caveat sentences outside Limitations
 and placement: the share of caveat material (every Limitations sentence plus
-caveat sentences elsewhere) that sits inside Limitations. A confident paper states findings plainly and keeps
-its caveats in one short, specific Limitations section.
+caveat sentences elsewhere) that sits inside Limitations. The fraction describes placement.
+A reader may need a qualification at the first mention of the finding.
 
 Advisory only. A flag is a prompt to reread the sentence, not a verdict:
 "may" in a Methods definition or an accurate "associated with" is fine.
@@ -114,7 +114,7 @@ CLOSER = re.compile(r"^(in conclusion|in summary|taken together|overall,|to conc
 FAMILIES = {"hedge": HEDGE, "caveat": CAVEAT, "throat": THROAT, "self_diminish": SELF_DIMINISH}
 REPORT_ORDER = ["key_points", "abstract", "abstract_conclusion", "introduction", "methods",
                 "results", "discussion", "limitations", "conclusion", "body", "supplement"]
-NO_CAVEAT_ZONES = {"key_points", "abstract", "introduction", "results", "conclusion"}
+REVIEW_SECTIONS = {"key_points", "abstract", "introduction", "results", "conclusion"}
 
 
 def mark(sentence: str) -> str:
@@ -168,7 +168,7 @@ def analyze(path: Path) -> dict:
     findings = defaultdict(list)
     for s in sents:
         sec, h = s["section"], s["hits"]
-        if h["caveat"] and sec in NO_CAVEAT_ZONES:
+        if h["caveat"] and sec in REVIEW_SECTIONS:
             findings[f"Caveats in {sec.replace('_', ' ')}"].append(s)
         if (h["caveat"] or h["hedge"]) and s["disc_opener"]:
             findings["Hedges or caveats in the Discussion opener"].append(s)
@@ -203,21 +203,21 @@ def analyze(path: Path) -> dict:
 
 
 def render(res: dict, max_examples: int) -> str:
-    L = [f"# Hedge and caveat check: `{res['file']}`", ""]
+    L = [f"# Hedge and caveat check: `{res['file']}`", "",
+         "Review suggestions only. Keep a qualification beside the claim when it changes the inference. "
+         "A defense left over from drafting may contain no flagged words.", ""]
     if res["placement"] is None:
-        L.append("- No caveat sentences detected.")
+        L.append("- No separate Limitations section or matching caveat wording detected.")
     else:
         L.append(f"- **Caveat sentences outside Limitations: {res['caveat_outside']}.** "
                  f"Placement: {res['placement']:.0%} of caveat material sits in Limitations "
                  f"({res['caveat_in_limitations']} Limitations sentences, {res['caveat_outside']} "
-                 "caveat sentences elsewhere). Aim for nearly all of it.")
+                 "caveat sentences elsewhere).")
     if res["has_limitations"]:
-        flag = " (long; an experienced author's is usually one paragraph)" \
-            if res["limitations_words"] > 260 else ""
         L.append(f"- Limitations: {res['limitations_sentences']} sentences, "
-                 f"{res['limitations_words']} words{flag}.")
-    else:
-        L.append("- No Limitations section detected. Caveats that matter belong in one.")
+                 f"{res['limitations_words']} words.")
+    elif res["caveat_outside"]:
+        L.append("- No separate Limitations section detected.")
     L += ["", "| Section | Sentences | Hedge terms | per 10 sentences | Caveat sentences | Stacked |",
           "|---|---:|---:|---:|---:|---:|"]
     for sec in REPORT_ORDER + sorted(set(res["stats"]) - set(REPORT_ORDER)):

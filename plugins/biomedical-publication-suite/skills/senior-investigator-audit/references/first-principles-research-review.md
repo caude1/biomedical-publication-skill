@@ -12,7 +12,7 @@ Reconstruct the path from patient experience or underlying process to recorded v
 
 Compare genuinely different contributions, including the strongest version of the current question. Consider a bolder interpretation, a simpler direct comparison, or a different question that makes better use of the evidence. Ask what a knowledgeable reader would believe differently under each. A descriptive distinction or informative null can carry a paper. Give ambitious hypotheses room to develop without forcing a mechanism or defaulting to a methods or lessons-learned paper.
 
-Read the closest original work, including studies that weaken the case for novelty. Follow alternate terminology and adjacent fields where they could explain the observations. Find what remains unresolved and why. Stop when further searching is unlikely to change the decision. Distinguish a limited search from a demonstrated gap.
+When prior work could change the direction, use [exploratory discovery](exploratory-literature-discovery.md). Test novelty against the closest original work and follow a live disagreement. Ask what changes the answer and what changes the question itself. Distinguish a limited search from a demonstrated gap.
 
 Consider the strongest case against your preferred direction. What observation would make you switch? Use an informative first look when authorized. For a consequential comparison, briefly record the rival predictions before testing, including the observations that suggested them. Keep the actual chronology, primary findings, harms and consequential contrary results. Follow the host skill's rules for formal analyses. Preserve exploratory freedom during brainstorming.
 

@@ -2,6 +2,8 @@
 
 This is the default look for a biomedical figure when nothing else decides it. It is guidance to start from, never a rule set. Use your own judgment about which parts to apply: one figure may take the whole system, another only the type scale, and another none of it because the data need a different form. Three things outrank it, in this order: the target journal's current artwork instructions, the design already established in the manuscript or project (new figures match the existing set), and whatever makes this comparison clearest.
 
+For an open design question, [choose the comparison and layout](scientific-figure-conception.md) before applying these defaults.
+
 ## What the style is for
 
 The aim is a figure that would look at home in JAMA, NEJM or a Nature journal and that a reader can interpret before reading the caption.

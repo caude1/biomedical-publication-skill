@@ -1,5 +1,7 @@
 # Evaluation for maintainers
 
+The [reader and discovery pilot](reader-discovery-pilot.md) compares interpretation, display choice and testable explanations in isolated synthetic tasks.
+
 The [scientific judgment pilot](scientific-judgment-pilot.md) uses an ordinary legend edit and an afternoon planning request to check unsolicited insight, restraint, and recovery of conditional decisions across threads.
 
 The [scientific argument pilot](scientific-argument-pilot/RESULTS.md) checks whether the suite builds a consequential argument across results, preserves the meaning of each finding, and follows an explicit methods-paper request. The test distinguishes a good author note from a good manuscript opening.

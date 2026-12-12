@@ -7,6 +7,8 @@ Four research skills in one plugin, centered on scientific reasoning and editori
 - **readable-scientific-code** writes and simplifies analysis code that its readers can follow and reproduce.
 - **scientific-exploration** finds consequential questions, develops competing explanations, and chooses a small informative probe or identifies the decisive data to obtain.
 
+See how the suite [tests what a reader understands](skills/biomedical-publication-suite/references/reader-friction.md), [chooses a figure by the comparison it reveals](skills/biomedical-publication-suite/references/scientific-figure-conception.md), and [follows scientific disagreements beyond saved papers](skills/scientific-exploration/references/exploratory-literature-discovery.md). Zotero is optional. Its notes and annotations can lead back to the original evidence.
+
 A routine edit can reveal a better scientific question. Each skill [follows those leads within the assignment](skills/biomedical-publication-suite/references/independent-scientific-judgment.md). For decisions about a project's direction, the coordinator [recovers the original discussions across accessible agents](skills/biomedical-publication-suite/references/investigator-intent-and-project-history.md) and [weighs the scientific return from further work](skills/biomedical-publication-suite/references/first-principles-research-review.md). An optional local transcript finder uses ripgrep and zstd for compressed records. It lists candidate paths and search gaps.
 
 The skills use established packages and libraries by default and write custom code only for a stated reason.

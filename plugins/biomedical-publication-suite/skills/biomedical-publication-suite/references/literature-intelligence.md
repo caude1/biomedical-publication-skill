@@ -2,6 +2,8 @@
 
 Use for literature-supported drafting, reference audits and evidence extraction. For formal reviews also read [review methods](review-methods.md). For the optional bundled verifier read [identifier verification](identifier-verification.md).
 
+For an unsettled explanation, conflicting literature or a potential new question, use [exploratory discovery and Zotero](exploratory-literature-discovery.md) and bring material sources back here for verification. For a known citation, an authorized Zotero attachment can supply the original passage directly.
+
 ## Establish scope before retrieval
 
 Translate the question into appropriate PICO/PECO/PCC or a simpler conceptual scope. Specify relevant population, intervention/exposure, comparator, outcomes, designs and time range; record meaningful assumptions. A targeted citation check need not become an exhaustive review. A narrative search is not a systematic search.

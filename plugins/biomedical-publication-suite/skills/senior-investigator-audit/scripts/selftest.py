@@ -161,6 +161,10 @@ def main() -> int:
         check("Abstract conclusion ends on a qualifier" in r.stdout
               and "Caveats in results" in r.stdout, "hedges and misplaced caveats found")
 
+        r = run(HERE / "hedge_lint.py", root / "manuscript/manuscript.md")
+        check("Review suggestions only" in r.stdout and "Aim for nearly all" not in r.stdout,
+              "placement remains descriptive in the reader report")
+
         # column_usage
         r = run(HERE / "column_usage.py", "--root", root, "--data", "data/raw",
                 "--out-csv", out / "cols.csv")

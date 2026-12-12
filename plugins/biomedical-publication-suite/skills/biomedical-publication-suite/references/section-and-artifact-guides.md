@@ -2,6 +2,8 @@
 
 Use the user's article type and current journal rules. For a full paper set a total and section budget with [length and balance](manuscript-length.md) before drafting. A generic structured abstract can use Background, Methods, Results, Conclusions, but no house structure is mandatory. [Article types](article-types.md) handles exceptions; [statistical reporting](statistical-reporting.md) governs numbers.
 
+Read a substantial abstract by itself. Identify what each sentence contributes and whether a clinician can say what was uncertain, why it mattered, who was compared, what was measured and what the results change. Recover the primary finding and its most important boundary from the words actually present. If method detail crowds out the contribution, reclaim space for the result or an informative contrast. Prefer the actual magnitude to a vague quantifier when it helps a reader judge the result. Avoid restating a percentage simply to close the abstract. Preserve required fields and important nulls or harms. A surprising secondary finding can sharpen the interpretation while retaining its status. Adapt the sequence to the journal.
+
 | Artifact | Scientific job and essential checks |
 |---|---|
 | Title | Identify question/construct/population and design when useful; avoid causal or novelty claims beyond evidence; check abbreviation and length rules |

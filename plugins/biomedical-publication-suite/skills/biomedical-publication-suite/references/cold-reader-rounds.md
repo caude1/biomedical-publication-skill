@@ -6,7 +6,7 @@ The coordinating agent owns the scientific decisions and the final files. Reader
 
 ## Prepare the reader's copy
 
-Freeze a read-only version of the artifact as the audience will encounter it. Share a manuscript with its figures and legends when that is the reading experience. Give a figure-first reader the rendered figure and its actual caption, at intended print or screen size. A reviewer of a table can receive the table and footnotes alone. For correspondence, identify the recipient's role and what they already know. Use versioned copies or equivalent stable identifiers so observations locate the right draft.
+Freeze a read-only version of the artifact as the audience will encounter it. Share a manuscript with its figures and legends when that is the reading experience. Give a figure-first reader the rendered figure at intended size. Where useful and feasible, reveal the caption and then the manuscript only after the reader records each first impression. Preserve information embedded in the artwork and report what was visible. A reviewer of a table can receive the table and footnotes alone. For correspondence, identify the recipient's role and what they already know. Use versioned copies or equivalent stable identifiers so observations locate the right draft.
 
 Put the reader's copy in its own folder, apart from the analysis, earlier drafts and notes, and point each reader at that folder only. A reader who can browse the project is no longer cold.
 
@@ -26,21 +26,23 @@ Give at least two readers different assignments, and three or four for a full ma
 |---|---|
 | Clinical or field reader | What question does the study answer, for whom, against which comparator, and how would this information change your understanding? Which sentence first made that clear? |
 | Methods or statistical reader | Recover the design, population, time origin, estimand or measured contrast and main inference. Identify any stronger reading the wording invites. If verifying a value, request the relevant source separately. |
-| Figure-first reader | Open the figure before reading anything else. Say what one mark, interval or percentage represents, compare two groups, and state the takeaway. Point to the label or visual choice behind each interpretation. Then say whether it looks like a figure from the target journal and what, if anything, looks crowded, misaligned, clipped or decorative. |
+| Figure-first reader | What drew your eye first? Decode one mark, interval or percentage and compare the groups. What did the caption add or change, and what does the paper ask this display to establish? Locate the cue that drove any reversal. Check hierarchy, fit to the journal, alignment and legibility. |
 | Reader with two minutes | Read only the title, abstract, figures and conclusion. State what the paper found, how strong the evidence is and what should change because of it. Whatever cannot be recovered from those parts is missing for most readers. |
 | Journal editor or outside specialist | What is the most consequential insight these findings could support together? Say where the text or displays actually make that argument. If the draft reads mainly as methods or lessons from one project, point to the evidence for a stronger scientific frame, if there is one. Flag any inference that goes beyond the evidence. |
 | Register reader | With the [prose register](prose-register.md) guide in hand, mark sentences that perform (a reveal, an aphorism, a narrator's summary), run loose, or carry too many contrasts to parse, and any that sound unlike the journal. Quote each one and say what it should state instead. |
 | Newcomer after a revision | Read the current version only. Mark every phrase that leans on an earlier version, an abandoned analysis or a discussion the reader never saw. |
-| First-time clinical reader | Read as a clinician who knows the field but not this project or, for a methods-heavy paper, this method. Mark each place where you stopped to ask what a phrase means, why the authors did something, or what a term refers to; each number or rule that looks arbitrary; and each sentence that defends against a concern you would not have had. A procedural statement this reader flags is confirmed by the methods reader before any cut. See [reader clarity](reader-friction.md). |
+| First-time clinical reader | Identify the first claim you had to reinterpret, the premise you needed earlier and any defense you could remove without losing meaning. Explain why. The coordinator checks procedural cuts with the methods reader. [Reader clarity](reader-friction.md) |
 | Reader of a supplement, response, or handoff | Try to complete the intended task, such as locating a sensitivity result, verifying a claimed revision, or understanding what decision a coauthor needs to make. |
 
 Use a short assignment such as the following, adapted to the artifact.
 
-> Read this version independently as the specified audience. Open only the files in this folder. Tell me in your own words what you think it shows and what you used to reach that interpretation. Locate any passage, panel or label that could lead a reader astray, explain the consequence, and offer a concrete improvement where you have one. Add any suggestion that would make it stronger or clearer for this audience. List what you actually opened and anything you could not inspect. Return feedback only; do not edit any file.
+> Read only the supplied files as the assigned audience. First tell me what you now believe, which observation changed your understanding and what remains unexplained. Where did you first grasp the point? If you had to revise an initial reading, locate the cue and the later fact. Then offer any specific criticism or improvement. Identify what you opened and what was unavailable. Return feedback only.
 
 Read the independent responses before sharing any feedback between readers. An accurate paraphrase gives more information about comprehension than a general endorsement. A reader can report that an artifact is clear. Avoid requiring a quota of criticisms.
 
 ## Adjudicate and revise
+
+Compare unaided accounts with the intended contribution before weighing advice. If the readers understood an unexpected finding and dispute its interpretation, examine their rival explanations against the evidence. Preserve the finding and give a promising hypothesis room. A preference for a familiar story or conventional plot carries little weight on its own. In the next round check that the central surprise still comes through as well as the corrected detail.
 
 Classify each material observation by what would change for the reader. A numerical error, incorrect causal inference or mislabeled axis takes priority over a stylistic preference. Check reported errors against the source output, protocol, citation or journal instructions. A reviewer may correctly identify confusion and propose a scientifically wrong fix. Resolve the confusion while retaining the correct meaning. A single documented error warrants correction regardless of how many readers missed it.
 

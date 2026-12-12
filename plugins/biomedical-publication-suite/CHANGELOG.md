@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.11.0 (2026-12-12)
+
+Fresh readers now describe what they understood before suggesting changes. The suite finds the first misleading cue, checks definitions across text and displays, and cuts leftover defenses while keeping meaningful qualifications beside the findings. It preserves surprising results that readers understood correctly.
+
+For difficult figures, the agent can compare layouts using published examples organized by the scientific question. Across the four skills, a promising observation can change the question itself. Literature discovery can follow disagreements across specialties and use Zotero notes and articles alongside independent searches, even without semantic indexing.
+
+**How to use it**
+
+- “Revise the abstract for a clinician seeing the study for the first time.”
+- “Find a figure that shows what the average hides.”
+- “Look beyond my saved papers for an explanation that would change our next analysis.”
+
 ## 1.10.0 (2026-12-12)
 
 All four skills now look for consequential comparisons, unused information and simpler approaches during ordinary assignments. The agent follows leads within the scope of the work. It can recognize when an existing paper is ready, when a stronger question is within reach, or when further investment has little scientific upside.

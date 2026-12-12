@@ -49,10 +49,10 @@ Rewriting shifts expressed certainty, usually upward, and the shift compounds ac
 ## 3. Lead with what matters
 
 - Find the sentence a colleague would repeat after hearing the talk. That sentence leads the abstract's results and conclusion, opens the Discussion, and decides the central figure.
-- The abstract conclusion says what was found and why it matters. It never ends on a limitation. The design is already named in the abstract's design line; restating "observational, so causality cannot be inferred" in the conclusion adds nothing.
+- Close the abstract with the finding and its meaning. Incorporate essential boundaries where readers form their interpretation.
 - The Introduction builds to the gap the study fills in as few paragraphs as the argument needs, and states the objective plainly.
 - The Discussion opens with the main finding and what it changes. Use prior work to explain the connection among the results or show where an expected pattern fails. Give a serious hypothesis enough space to make a case. Close on what the study teaches.
-- Cover each subject in one place (Mensh and Kording's rule). That is the structural reason caveats live in one section: a limitation stated in the abstract, again in the results, and again in the discussion is three dilutions of one point.
+- Group a detailed limitation in one place. Keep standalone elements accurate even if that requires repeating a definition.
 - A title may state the finding when the design supports the verb.
 - Each paragraph has one job and hands off to the next. A reader should be able to say why paragraph B follows paragraph A.
 
@@ -77,10 +77,12 @@ Keep sentences declarative, subjects concrete, and numbers doing the persuading.
 
 A hedge is load-bearing or it is deleted. For each qualifier, ask what specific uncertainty it carries. If you cannot name one, delete it. Good writers hedge by choice, not by tic, and they trust the reader's common sense (Pinker). The usual tics are "apparently", "comparatively", "fairly", "in part", "presumably", "relatively", "seemingly", "somewhat", "to some extent", and "may" or "might" stacked on "suggest".
 
+A “zombie hedge” can be an assertion. “The study never sought to evaluate staff performance” may answer only a discarded drafting objection. Cut it when irrelevant. Keep “Only weekday visits were recorded” if that defines the observation window. Check what an outsider would infer before the next sentence. Repair the earliest misleading label or verb. If the finding is correctly understood but challenges a prior belief, keep it and show the evidence for competing accounts.
+
 ## 5. Where caveats go
 
 - **One Limitations paragraph** near the end of the Discussion, usually three to six sentences. Each names a specific limitation, the direction and rough size of its likely effect when known (as STROBE asks), and, in a clause, what the analysis did about it. Biases too small to matter need no sentence. No boilerplate ("the retrospective design") unless you name the actual threat it creates. Do not list problems the audit fixed. Do not end the paper on limitations.
-- **The abstract carries no caveats,** with one exception: if the target journal's structured abstract has its own limitations field (Annals of Internal Medicine's does, for example), write one specific sentence there naming the main limitation. Follow the journal's format; do not import the habit elsewhere.
+- **Test the abstract independently.** Preserve consequential limits and required disclosures. Replace a stock warning with the specific observation the design permits.
 - **A qualification that changes what a claim means is not a caveat.** Build it into the claim ("among patients aged 65 and older, …") and move on.
 - **Replace a vague caveat with a number when an analysis earned its place:** an E-value, a tipping point for missing data, a negative-control result, a bound. "An unmeasured confounder would need a risk ratio of at least 2.6 with both treatment and outcome to explain the association away" is a confident sentence about robustness; "residual confounding cannot be excluded" is a hedge.
 - **Reporting obligations are not hedges.** Deviations from a registered protocol or SAP, exclusions, and missing-data handling are reported plainly in Methods.
@@ -117,7 +119,7 @@ The report and your message to the user get the same review. Lead with findings 
 
 ## 9. Checks after drafting
 
-1. `python3 $S/hedge_lint.py <draft>`: caveat placement near 100%, no caveats in the abstract (apart from a journal's own limitations field), results, or conclusion, no stacked hedges outside Limitations.
+1. Run `python3 $S/hedge_lint.py <draft>` to find passages worth reading. Ignore the placement fraction as an editing target. Remove a potential defense mentally. Keep what changes the inference or fulfills reporting obligations, including qualifications the reader might never think to request. Read unflagged statements for defenses of abandoned ideas too.
 2. `python3 $S/trace_numbers.py --doc <draft> --outputs _audit/work/results`: no unmatched numbers.
 3. Every verb matches the claim list. There are no silent upgrades.
 4. Methods match the code.

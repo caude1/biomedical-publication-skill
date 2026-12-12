@@ -4,6 +4,8 @@ Publication text must make sense without internal task history. Keep author ques
 
 ## Displays
 
+If the current display conceals the scientific relationship, [reconsider the design](scientific-figure-conception.md). Check the rendered figure before the caption, then together. Fix a misleading first impression in the artwork.
+
 Default to a short informative title plus only the caption/footnote text needed for standalone interpretation. Tables often need only a title and essential footnotes. Do not require every display to have a subtitle, panel narrative, design rationale, limitations paragraph, model exposition or Results summary.
 
 Titles identify the question or comparison. Axes/column headers carry variables and units. Add population, denominator, timepoint, interval definition, adjustment or abbreviation information only when the display would otherwise be ambiguous. Explain non-obvious encodings; do not describe visible colors, axes or panel geography the reader can already see. Avoid repeating information already clear in the title, labels, table or shared Methods.

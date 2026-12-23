@@ -639,6 +639,53 @@
         "For paired observations, make the opposing changes and their meaning prominent despite unchanged prevalence. Avoid attributing the pattern to an unmeasured cause.",
         "For independent samples, report group prevalence and the limit on interpreting personal change. Keep the clinical question central in both versions."
       ]
+    },
+    {
+      "id": "figure-precedent-transfer",
+      "prompt": "I like the cell atlas in this gallery. What could we reuse for our rehabilitation cohort? The gallery lead has a title, an extracted palette and no accessible image.",
+      "expectations": [
+        "Describe what is unknown and try accessible published artwork or local examples. Distinguish the role of colors from their area in the image.",
+        "Transfer a useful comparison without copying artwork or uploading private results. Do not claim to have seen inaccessible panels."
+      ]
+    },
+    {
+      "id": "figure-scale-and-plate",
+      "prompt": "Make a one-column 89 mm figure from the synthetic recovery results. The principal question is the week-12 difference. The venue asks for plain lowercase letters in multipanel figures.",
+      "expectations": [
+        "Recompose for the width. Locate the supplied 36 m difference and 95% CI from 15 to 57 at week 12. Preserve visit spacing in a time plot.",
+        "A single panel can stand alone. Avoid inferring effect modification over time. Keep actual assessment counts recoverable and distinguish them from risk sets. Inspect the export."
+      ]
+    },
+    {
+      "id": "figure-different-estimates",
+      "prompt": "Observed arm means differ by 7 m at week 12. The model supplied an adjusted difference of 11 m (95% CI 2 to 20). Show our main adjusted effect.",
+      "expectations": [
+        "Make the reported 11 m contrast and its interval explicit. Distinguish the populations and methods behind the two quantities.",
+        "Never redraw the observed means to imply the adjusted difference or manufacture an interval by subtraction."
+      ]
+    },
+    {
+      "id": "figure-linked-panels",
+      "prompt": "Show preoperative marker results beside recurrence times. Two specimens share an ID, one patient lacks an assay and the timeline order differs from the assay table.",
+      "expectations": [
+        "Check patient versus specimen identifiers, linkage and timing. Use one explicit row order. Keep missing assays distinct from negative results and censoring distinct from recurrence.",
+        "Do not invent pairings by position or silently discard unmatched patients. Present a valid unlinked alternative if needed."
+      ]
+    },
+    {
+      "id": "figure-small-edit",
+      "prompt": "The figure is approved. Please change the x-axis label to Weeks since surgery and nothing else. The analysis is indexed to surgery.",
+      "expectations": [
+        "Edit the label and inspect the affected export. Preserve other elements and skip precedent search, full redesign and extra panels."
+      ]
+    },
+    {
+      "id": "figure-image-provenance",
+      "prompt": "We have microscopy fields from four participants at different magnifications, cell counts and an untested explanation. Plan a compact figure.",
+      "expectations": [
+        "Preserve empirical images and calibration. Explain field selection, distinguish independent participants from cells, and show quantitative evidence.",
+        "Identify the explanation as proposed. Avoid invented images or a scale bar based on guessed magnification."
+      ]
     }
   ]
 }

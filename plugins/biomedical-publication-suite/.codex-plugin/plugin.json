@@ -1,6 +1,6 @@
 {
   "name": "biomedical-publication-suite",
-  "version": "1.12.0",
+  "version": "1.13.0",
   "description": "Four biomedical research skills for scientific exploration, manuscript writing, senior-investigator project audits, and readable scientific code.",
   "author": {
     "name": "caude1"
@@ -18,6 +18,7 @@
       "Find the manuscript story",
       "Draft full manuscripts",
       "Refine abstracts and display text",
+      "Generate reproducible figures and inspect print proofs",
       "Humanize scientific prose without detector gaming",
       "Preserve author voice and protected scientific content",
       "Audit before-and-after revision invariants",

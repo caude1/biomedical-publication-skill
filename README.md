@@ -17,7 +17,7 @@ The skills use established packages and libraries by default and write custom co
 
 It is built for real research projects with figures, tables, model outputs, notes, partial drafts, reviewer comments, journal instructions, and messy intermediate files. The goal is not to summarize everything in the folder. The goal is to help the agent write like a careful biomedical author: clear, accurate, confident where the evidence supports confidence, and honest about what still needs author review.
 
-Before a near-final manuscript or figure is handed over, the skill runs [cold reads](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/cold-reader-rounds.md): fresh subagents that know nothing about the project read the actual draft or rendered figure from different perspectives, the main agent weighs their feedback against the evidence and revises, and new readers check the result. New figures start from a [house style](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/figure-house-style.md) meant to look at home in a major clinical journal; it is a default the agent adapts, not a rule set. See the [synthetic two-panel figure](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/assets/figure-example.png) with its [print PDF](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/assets/figure-example.pdf) and [R script](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/assets/figure-example.R).
+Before a near-final manuscript or figure is handed over, [fresh readers](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/cold-reader-rounds.md) read the draft or rendered figure independently. The main agent weighs their feedback against the evidence, revises and gives the result to new readers. The [figure house style](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/figure-house-style.md) adapts to the comparison, the project and the target journal.
 
 Near submission, one fresh reader can judge the title and abstract alone. The coordinator [checks the comparison](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/manuscript-evidence-audit.md) against the actual analysis and uses the evidence to sharpen the [cover letter or reviewer response](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/revision-response-and-submission.md). Try “What would an outside reviewer think we found, and does the analysis support it?”
 
@@ -436,6 +436,22 @@ The skill emphasizes:
 - cold reads by fresh readers before a near-final draft or figure is handed over;
 - figures drawn to a restrained, journal-quality default;
 - clean publication text first, with author checks kept separate.
+
+## Figure generation
+
+Try “Design a figure that shows when the groups separated and how uncertain the difference is. Make it work at the journal's print width.”
+
+For open design decisions, the suite can [look for published examples](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/scientific-figure-conception.md), including the CNS Paper Figure Gallery. It checks the artwork and caption, builds an original figure from study outputs, and compares alternatives when the scientific reading could change. [Optional tools](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/tool-contracts.md#find-published-figures) search gallery metadata and render color and grayscale print proofs locally from PDFs.
+
+### One study at two widths
+
+In this synthetic example the full-width figure aligns the program period, numbers assessed, group means and between-group differences. The [one-column version](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/assets/recovery-compact.pdf) concentrates on the difference. Both come from the same [R script](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/assets/recovery-example.R) and [synthetic estimates](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/assets/recovery-example.csv).
+
+![Synthetic knee rehabilitation trial with a primary difference of 36 metres at week 12 and a less precise difference of 10 metres at week 24](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/assets/recovery-example.png)
+
+Explore the [full-width PDF](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/assets/recovery-example.pdf), [assay matrix with individual follow-up](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/assets/patient-example.png), [time to booking and attendance](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/assets/figure-example.png) and [subgroup forest plot](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/assets/forest-example.png). [All five designs with data and source](plugins/biomedical-publication-suite/skills/biomedical-publication-suite/references/figure-house-style.md#runnable-designs)
+
+[What we tested](plugins/biomedical-publication-suite/tests/figure-generation-pilot.md)
 
 ## Repository Layout
 

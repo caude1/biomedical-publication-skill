@@ -1,5 +1,7 @@
 # Evaluation for maintainers
 
+The [figure generation pilot](figure-generation-pilot.md) covers reference discovery, building original figures, print proofs and readers' interpretations. Run `python3 -m unittest discover -s tests -p 'test_figure*.py'` for offline checks. Poppler enables the PDF tests. R with ggplot2 3.5 or newer, Cairo and ragg enables the render and row-order test. Inspect skipped tests when assessing coverage.
+
 The [reader and discovery pilot](reader-discovery-pilot.md) compares interpretation, display choice and testable explanations in isolated synthetic tasks.
 
 The [scientific judgment pilot](scientific-judgment-pilot.md) uses an ordinary legend edit and an afternoon planning request to check unsolicited insight, restraint, and recovery of conditional decisions across threads.

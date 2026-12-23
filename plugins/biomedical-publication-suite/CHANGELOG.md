@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.13.0 (2026-12-23)
+
+The suite can look for published figures that solve a similar design problem, inspect the artwork and caption, and try different layouts using your own results. An optional search of the CNS Paper Figure Gallery finds overviews and results figures. Search terms are filtered locally within a selected public topic.
+
+New runnable R examples show a recovery trial at two print widths and an assay matrix aligned to each patient's follow-up. The original referral example now keeps the comparison fixed when groups are reordered. A synthetic forest plot now derives its intervals from the counts using a documented method, changing four displayed limits in three rows.
+
+An optional local tool renders color and grayscale PDF proofs and reports size and font embedding. Fresh readers can test the key comparison at the intended width before delivery. In a blinded one-column exercise both versions conveyed the estimates. Reviewers split on the layout, prompting clearer direction cues and extra space around confidence limits.
+
+**How to use it**
+
+- “Find published figures that show this kind of comparison, then design an original figure from our data.”
+- “Show how the treatment difference evolves and make the primary visit easy to find.”
+- “Align each patient's assay results with follow-up and keep missing measurements visible.”
+- “Rework this figure for one column and check it in grayscale.”
+
 ## 1.12.0 (2026-12-23)
 
 Near submission, one fresh reader can see just the title and abstract. The coordinating agent checks the study independently to tell whether the abstract hid an important finding, the comparison needs repair or another readership would benefit more. A replication that changes what clinicians can expect can carry the paper.

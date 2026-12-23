@@ -1,0 +1,18 @@
+series,week,assessed,metres,lower,upper
+Supervised,0,120,224,210,238
+Supervised,2,116,276,262,290
+Supervised,6,115,342,328,356
+Supervised,12,112,396,381,411
+Supervised,18,109,407,392,422
+Supervised,24,105,420,404,436
+Home,0,120,222,208,236
+Home,2,118,265,251,279
+Home,6,113,315,301,329
+Home,12,110,360,345,375
+Home,18,105,385,370,400
+Home,24,104,410,394,426
+Supervised minus home,2,,11,-9,31
+Supervised minus home,6,,27,7,47
+Supervised minus home,12,,36,15,57
+Supervised minus home,18,,22,1,43
+Supervised minus home,24,,10,-13,33

@@ -1,0 +1,15 @@
+patient_id,M1,M2,M3,M4,months,endpoint
+P01,Negative,Positive,Negative,Negative,18,Censored
+P02,Positive,Positive,Negative,Unassayed,6,Recurrence
+P03,Negative,Negative,Negative,Negative,24,Censored
+P04,Negative,Negative,Positive,Negative,9,Censored
+P05,Positive,Negative,Positive,Negative,4,Recurrence
+P06,Positive,Unassayed,Negative,Positive,15,Censored
+P07,Negative,Positive,Negative,Negative,12,Recurrence
+P08,Negative,Negative,Negative,Unassayed,21,Censored
+P09,Positive,Negative,Negative,Negative,8,Recurrence
+P10,Negative,Negative,Positive,Positive,20,Recurrence
+P11,Positive,Negative,Negative,Negative,24,Censored
+P12,Unassayed,Negative,Positive,Negative,11,Censored
+P13,Negative,Negative,Negative,Negative,14,Recurrence
+P14,Negative,Positive,Unassayed,Negative,5,Censored

@@ -16,7 +16,7 @@ Put the reader's copy in its own folder, apart from the analysis, earlier drafts
 
 Each reader is a new subagent with no memory of the conversation. In Claude Code, start an ordinary agent with the Agent tool; a fork inherits the whole conversation and cannot serve. In Codex and other hosts, use whatever starts a worker with a clean context. Start all readers of a round in one step so they run in parallel and cannot see one another's answers.
 
-Supply only the artifact, the audience, the assignment and any viewing instructions. Withhold the intended message, earlier reviews, the change list and author deliberations. Reserve analytic sources for an evidence reviewer or for adjudication after first impressions. A figure reader must open the image itself. A text description of a figure, or text extracted from a PDF, tests the description and says nothing about the figure.
+Supply only the artifact, the audience, the assignment and any viewing instructions. Withhold the intended message, earlier reviews, the change list and author deliberations. Reserve analytic sources for an evidence reviewer or for adjudication after first impressions. For a difficult new layout, give separate readers the candidate exports at matched physical widths and withhold their design history. One can read a grayscale proof. Ask them to recover a specific row or contrast across panels after the unaided reading. If the final version changes, repeat that practical test with a new reader. A figure reader must open the image itself. A text description of a figure, or text extracted from a PDF, tests the description and says nothing about the figure.
 
 ## First round: independent interpretations
 

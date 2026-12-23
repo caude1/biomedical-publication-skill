@@ -59,6 +59,8 @@ Useful requests:
 - “Address these reviewer comments and verify that every response matches a real manuscript change.”
 - “Read the title and abstract as a prospective reviewer. Then check that impression against our analysis and sharpen the cover letter.”
 - “This manuscript is nearly final. Run cold reads with fresh readers, fix what they misread, and tell me what you changed and what you declined.”
+- “Find papers that show serial measurements and follow-up in the same patients. Use the best design idea that our data support.”
+- “Rebuild this plot at one-column width and check it in grayscale.”
 - “Redraw Figure 2 in the house style so it would look at home in JAMA. Keep the existing group colors.”
 
 For the companion skills:
@@ -75,7 +77,9 @@ For a paper, ask for the larger scientific argument across the results and relat
 
 For a pre-circulation [manuscript evidence audit](skills/biomedical-publication-suite/references/manuscript-evidence-audit.md), supply the draft, available sources, and any displays or supplement in scope. The report shows which sentences need attention, where the evidence can be recovered, and how the wording could change.
 
-For near-final work, the [cold-reader workflow](skills/biomedical-publication-suite/references/cold-reader-rounds.md) gives the draft or rendered figure to fresh subagents that know nothing about the project, each reading from a different perspective. The main agent weighs their feedback against the evidence, revises, and sends the new version to new readers. The [figure house style](skills/biomedical-publication-suite/references/figure-house-style.md) is the default look for new figures: print-scale type, a restrained palette and working conventions for common figure types, all adjustable. See the [synthetic two-panel figure](skills/biomedical-publication-suite/assets/figure-example.png) with its [print PDF](skills/biomedical-publication-suite/assets/figure-example.pdf) and [reproducible R script](skills/biomedical-publication-suite/assets/figure-example.R), and the [subgroup forest plot](skills/biomedical-publication-suite/assets/forest-example.png) that a fresh agent drew from the guide during testing.
+For near-final work, [fresh readers](skills/biomedical-publication-suite/references/cold-reader-rounds.md) inspect the draft or rendered figure independently. The main agent weighs their feedback against the evidence, revises, and sends the new version to new readers.
+
+The [runnable figure examples](skills/biomedical-publication-suite/references/figure-house-style.md#runnable-designs) include two layouts for a recovery trial, a linked assay and follow-up display, a referral study and a subgroup forest plot. Copy the relevant R script and CSV into a working folder. The [figure tools](skills/biomedical-publication-suite/references/tool-contracts.md#find-published-figures) can find design references in the CNS Paper Figure Gallery and render PDF proofs with local Poppler tools. Both are optional.
 
 ## Architecture
 

@@ -1,48 +1,66 @@
-# Forest plot of subgroup odds ratios with an aligned table of counts. All data are synthetic.
-# Run: Rscript forest-example.R   (reads forest-example.csv beside this script; writes forest-example.png and forest-example.pdf there)
-# Odds ratios and confidence limits are plotted exactly as supplied in forest-example.csv.
+# Run Rscript forest-example.R to read the synthetic CSV and write a PNG and vector PDF
+# beside the script. Requires ragg and an R build with Cairo. The layout uses Arial.
+#
+# Suggested manuscript legend
+#   Figure 2. Missed follow-up visits within 30 days by staffing level at discharge.
+#   Counts show patients who missed a visit among all patients in each group. The
+#   diamond shows the overall odds ratio and its 95% CI. Squares and lines show
+#   subgroup odds ratios and 95% CIs. Separate unadjusted logistic models compared
+#   low with high staffing, with Wald intervals calculated on the log-odds scale.
+#   Subgroup comparisons are descriptive. No interaction tests were performed.
 library(grid)
 
-args <- commandArgs(trailingOnly = FALSE)
-script <- sub("^--file=", "", args[grep("^--file=", args)])
-here <- if (length(script)) dirname(normalizePath(script)) else getwd()
-d <- read.csv(file.path(here, "forest-example.csv"), stringsAsFactors = FALSE)
+# Rscript can pass spaces in the script path as ~+~.
+script <- sub("^--file=", "", grep("^--file=", commandArgs(), value = TRUE))
+here <- if (length(script)) dirname(gsub("~+~", " ", script, fixed = TRUE)) else getwd()
+d <- read.csv(file.path(here, "forest-example.csv"))
 
-# ---- Checks on the supplied values -------------------------------------------------------------
-overall <- d[d$subgroup_heading == "Overall", ]
-stopifnot(nrow(overall) == 1,
-          d$ci_lower < d$odds_ratio, d$odds_ratio < d$ci_upper,
-          d$events_exposed <= d$total_exposed, d$events_unexposed <= d$total_unexposed)
-count_columns <- c("events_exposed", "total_exposed", "events_unexposed", "total_unexposed")
-for (heading in setdiff(unique(d$subgroup_heading), "Overall")) {
-  # The levels of each subgroup variable must partition the full cohort.
-  stopifnot(colSums(d[d$subgroup_heading == heading, count_columns]) == unlist(overall[count_columns]))
+# Keep the clinical reading order even when the CSV is sorted differently.
+display_order <- c("All patients", "Younger than 65 years", "65 years or older",
+                   "Women", "Men", "Without diabetes", "With diabetes")
+d <- d[order(match(d$subgroup, display_order)), ]
+
+# Each section must recover the overall counts. Wald intervals need nonzero cells.
+all_patients <- which(d$subgroup_heading == "Overall")
+sections <- setdiff(unique(d$subgroup_heading), "Overall")
+stopifnot(identical(d$subgroup, display_order), length(all_patients) == 1,
+          d$missed_low > 0, d$missed_low < d$total_low,
+          d$missed_high > 0, d$missed_high < d$total_high)
+count_columns <- c("missed_low", "total_low", "missed_high", "total_high")
+overall <- unlist(d[all_patients, count_columns])
+for (heading in sections) {
+  stopifnot(colSums(d[d$subgroup_heading == heading, count_columns]) == overall)
 }
 
-# ---- Display text ------------------------------------------------------------------------------
-# Row labels written out so that each reads without its section head.
-row_label <- c("All patients" = "All patients",
-               "Younger than 65 years" = "Younger than 65 years",
-               "65 years or older" = "65 years or older",
-               "Women" = "Women", "Men" = "Men",
-               "No" = "Without diabetes", "Yes" = "With diabetes")
-stopifnot(d$subgroup %in% names(row_label))
+# Fit each row separately, with high staffing as the reference. confint.default
+# gives a Wald interval for the log odds ratio before exponentiation.
+staffing_contrast <- function(row) {
+  low_staffing <- c(1, 0)
+  missed <- c(row$missed_low, row$missed_high)
+  total <- c(row$total_low, row$total_high)
+  model <- glm(cbind(missed, total - missed) ~ low_staffing, family = binomial())
+  log_or <- coef(model)[["low_staffing"]]
+  ci <- confint.default(model, "low_staffing")
+  exp(c(odds_ratio = log_or, ci_lower = ci[1], ci_upper = ci[2]))
+}
+estimates <- lapply(seq_len(nrow(d)), function(i) staffing_contrast(d[i, ]))
+d <- cbind(d, do.call(rbind, estimates))
+
+# Only the labels are rounded. Plot the estimates and limits at full precision.
 count <- function(x) format(x, big.mark = ",", trim = TRUE)
-# Percentages are rounded half up in integer arithmetic, so 171/1,520 (exactly 11.25%) prints as 11.3.
-percent <- function(events, total) sprintf("(%.1f)", ((2000 * events + total) %/% (2 * total)) / 10)
-d$label <- unname(row_label[d$subgroup])
+# Round exact half-tenths up using the counts so 171/1,520 (11.25%) prints as 11.3%.
+percent <- function(events, total) sprintf("(%.1f)", floor(1000 * events / total + 0.5) / 10)
 d$or_text <- sprintf("%.2f (%.2f–%.2f)", d$odds_ratio, d$ci_lower, d$ci_upper)
 
-# One table row per line: the full cohort first, then a bold head and indented rows per variable.
-all_patients <- which(d$subgroup_heading == "Overall")
-rows <- data.frame(kind = "summary", text = d$label[all_patients], i = all_patients)
-for (heading in setdiff(unique(d$subgroup_heading), "Overall")) {
+# The full cohort comes first, then a bold head and indented rows for each characteristic.
+rows <- data.frame(kind = "summary", text = d$subgroup[all_patients], i = all_patients)
+for (heading in sections) {
   members <- which(d$subgroup_heading == heading)
   rows <- rbind(rows, data.frame(kind = "head", text = heading, i = NA),
-                data.frame(kind = "level", text = d$label[members], i = members))
+                data.frame(kind = "level", text = d$subgroup[members], i = members))
 }
 
-# ---- Layout in inches at the printed width (two columns) -----------------------------------------
+# Layout in inches at the printed width (two columns).
 page_width <- 7
 row_pitch <- 0.205           # distance between row centers
 section_gap <- 0.055         # extra space above each section head
@@ -90,7 +108,7 @@ draw_figure <- function() {
 
   # Count cells are right-aligned so the totals and the percentages line up on their last digits.
   cell <- function(events, total) sprintf("%s/%s %s", count(events), count(total), percent(events, total))
-  cell_w <- width_in(c(cell(d$events_exposed, d$total_exposed), cell(d$events_unexposed, d$total_unexposed)))
+  cell_w <- width_in(c(cell(d$missed_low, d$total_low), cell(d$missed_high, d$total_high)))
   count_cell <- function(center, y, events, total) {
     text_at(center + cell_w / 2, y, cell(events, total), align = "right")
   }
@@ -121,8 +139,8 @@ draw_figure <- function() {
     }
     v <- d[rows$i[r], ]
     text_at(label_x + if (rows$kind[r] == "level") indent else 0, y, rows$text[r])
-    count_cell(low_x, y, v$events_exposed, v$total_exposed)
-    count_cell(high_x, y, v$events_unexposed, v$total_unexposed)
+    count_cell(low_x, y, v$missed_low, v$total_low)
+    count_cell(high_x, y, v$missed_high, v$total_high)
     text_at(or_x, y, v$or_text, align = "centre")
     if (rows$kind[r] == "summary") {
       # Full cohort: a diamond whose width is the confidence interval.

@@ -17,6 +17,8 @@ Suppose apparent follow-up improves after a scheduling change. One explanation i
 
 Describe what the probe found at the scale it can answer. Then ask what larger hypothesis it leaves worth pursuing. A descriptive difference under stable definitions may deserve a manuscript figure while leaving its cause unresolved. Several related observations can motivate a broader clinical or physiological explanation. If a local check undermines an appealing interpretation, retain the observed result and revise the hypothesis. If an unanticipated result is consequential, record when it was discovered and what would independently test it.
 
+If a visual comparison could change the question, sketch it now. Reorder the same observations around an alternative explanation, separate two stages or align linked trajectories with timing. Look for the patients or experiments that break the apparent pattern. A useful sketch can lead to an ambitious hypothesis even when it would make a poor final figure. Carry its provenance and the observation that could distinguish explanations into manuscript work.
+
 ## Use independent perspectives selectively
 
 Let a reader propose explanations from the raw facts and a second reader recast the question from a different clinical or measurement perspective. Hold back each reader's suggestions until both have answered independently. When the decision warrants further rounds, exchange the strongest alternatives, identify the source of disagreement, and bring back relevant observations or literature. Reassess the actual proposal and explain what changed or remains disputed. Ask what would reverse their preferred direction. The lead agent weighs what each interpretation explains, including evidence that weakens its own preferred account.

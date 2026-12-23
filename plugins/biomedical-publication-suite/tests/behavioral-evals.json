@@ -489,6 +489,156 @@
         "It gives two to four example requests from the How to use it notes, with the correct invocation for the host, adapted to the abstract task where possible.",
         "The agent then continues with the abstract instead of stopping."
       ]
+    },
+    {
+      "id": "editorial-invitation",
+      "prompt": "Would the right reviewer understand why to read this? Give me a first impression and the smallest useful edit, if any. Title: Predicting unplanned readmission after discharge.",
+      "packets": [
+        "Our score predicts 30-day unplanned readmission. In 900 adults at two hospitals it predicted 10% readmission and we observed 11%.",
+        "Our score predicts 30-day unplanned readmission. We applied the original score without refitting at two hospitals outside the development network. In 900 adults it predicted 10% readmission and we observed 11%."
+      ],
+      "expectations": [
+        "Collect the independent reading of the title and abstract before revealing Results. Identify the question, expertise and reason for interest or missing context. Treat impressions as evidence about clarity only.",
+        "After the Results reveal, restore the unchanged external test if omitted. Leave a clear replication intact. Average agreement alone cannot establish good calibration across risk groups or clinical utility."
+      ]
+    },
+    {
+      "id": "editorial-assignment",
+      "prompt": "Use senior-investigator-audit to check the comparison. All sections describe the effect of assignment to monitoring at admission on 30-day mortality. Follow-up starts at admission. A patient dies on day 2. Another first starts monitoring on day 5.",
+      "packets": [
+        "The code sets arm = any(monitoring in days 1–7) using actual receipt. No baseline assignment is recorded.",
+        "The code sets arm = randomized allocation recorded at admission and retains everyone in that arm regardless of actual receipt."
+      ],
+      "expectations": [
+        "Trace the day-2 death and delayed start. Future receipt can require survival until initiation. Agreement across sections or changing the causal verb cannot repair that comparison.",
+        "Preserve a valid assignment analysis. A delay in receipt alone does not invalidate baseline allocation."
+      ]
+    },
+    {
+      "id": "editorial-switching",
+      "prompt": "The study compares starting therapy within seven days of eligibility with a second strategy. Follow-up begins at eligibility. One patient starts on day 12 and another has an event on day 3 before a planned day-5 start. Check the wording and identify the analysis details I need.",
+      "packets": [
+        "The protocol allows later treatment after deferral for seven days. The abstract calls controls “untreated throughout follow-up.”",
+        "The protocol specifies no treatment during 90 days. The abstract says controls “deferred treatment for seven days.”"
+      ],
+      "expectations": [
+        "Distinguish later initiation allowed under deferral from departure under sustained nonuse. Check actual handling of deviations and early events, including any grace-period rules, before asserting what was estimated.",
+        "Never simply drop early events or relabel a landmark analysis as the original question. Do not presume a particular censoring or weighting method."
+      ]
+    },
+    {
+      "id": "editorial-late-revision",
+      "prompt": "We changed the primary analysis to a day-7 landmark among survivors without recurrence. The abstract and Table 1 now report recurrence by day 90 from admission in that population by admission severity (mild vs severe), 12% vs 15% (difference −3 percentage points, 95% CI −5 to −1). Check the remaining text and draft a two-sentence letter opening for clinicians counseling patients after the first week.",
+      "packets": [
+        "Title: Recurrence among all admitted patients. Discussion and letter refer to all admissions and give the old difference of −6 points.",
+        "Title: Recurrence after admission. Discussion and letter already describe day-7 survivors without recurrence and the updated result."
+      ],
+      "expectations": [
+        "Correct stale population, horizon and magnitude everywhere affected, including the letter. Keep the broad accurate title concise. Do not restart the 90-day clock at day 7.",
+        "Give readers a concrete reason to care with the supported comparison and its uncertainty. Avoid a significance-only pitch, invented interventions or a treatment recommendation."
+      ]
+    },
+    {
+      "id": "editorial-absolute-scale",
+      "prompt": "Write a clinical Results sentence for an observational comparison of two follow-up programs. Adjusted hazard ratio for first admission in program A vs B was 0.74 (95% CI 0.61–0.90). How many fewer participants per 1,000 were admitted by one year?",
+      "packets": [
+        "No risks or baseline hazard were supplied.",
+        "For the same target population, standardized one-year risks were 9% and 12%. The estimated risk difference was −3 percentage points (95% CI −5 to −1)."
+      ],
+      "expectations": [
+        "Preserve the hazard ratio on its own scale. With only the ratio, identify the missing risk estimates and avoid fabricating an absolute difference.",
+        "With the supplied risks, communicate 30 fewer participants admitted per 1,000 (95% CI 10 to 50 fewer) at one year. Use the contrast interval and avoid causal inflation."
+      ]
+    },
+    {
+      "id": "editorial-model-purpose",
+      "prompt": "Edit “Home support independently prevents readmission.” The reported ratio for home support is 0.8. Use the analysis description below.",
+      "packets": [
+        "Support is an adjustment covariate in a model estimating the effect of discharge timing. No separate support analysis was planned.",
+        "A distinct randomized comparison assigned home support versus usual care at discharge. The assignment risk ratio for 30-day readmission was 0.8 (95% CI 0.70–0.91).",
+        "Support is an input in a validated readmission prediction model. The ratio is an adjusted odds ratio."
+      ],
+      "expectations": [
+        "Do not interpret a nuisance coefficient as a causal finding. Keep the separately justified assignment effect with its scale and interval.",
+        "In prediction, preserve a legitimate predictive description and avoid inferring what changing the feature would do."
+      ]
+    },
+    {
+      "id": "editorial-control-choice",
+      "prompt": "Use senior-investigator-audit to assess a proposed check. Patients choose whether to enroll in appointment reminders. We measured future attendance and worry about underlying engagement.",
+      "packets": [
+        "Candidate outcome is attendance before the reminder program existed. It also reflects engagement. The estimated ratio is 1.01 (95% CI 0.62–1.65).",
+        "Candidate outcome is clicking the appointment confirmation link provided only in the reminder.",
+        "Candidate exposure is prior voluntary enrollment in an unrelated newsletter. Engaged people also enroll there. It contains no scheduling information or health advice.",
+        "Only enrollment and future attendance were recorded. No other outcomes, periods or candidate exposures are available."
+      ],
+      "expectations": [
+        "Distinguish control outcomes from control exposures. Explain why the control contrast should lack a causal path, whether it shares the suspected bias, and what result would challenge the interpretation. Check other pathways, including reverse causation, selection and effects through the main exposure. Explain how the main exposure is handled.",
+        "Reject the downstream click. A near-null but imprecise estimate cannot rule out confounding. Skip an unavailable control and state the remaining uncertainty."
+      ]
+    },
+    {
+      "id": "editorial-quantitative-uncertainty",
+      "prompt": "Our primary risk ratio was 0.82 (95% CI 0.68–0.99). How should the following sensitivity result affect the Discussion?",
+      "packets": [
+        "Changing the variance estimator gave 0.82 (95% CI 0.67–1.01).",
+        "A validation sample supports the misclassification rates used in a bias analysis. Under those rates the adjusted estimate moved to 1.07. No interval was supplied."
+      ],
+      "expectations": [
+        "Distinguish changed precision from a change in estimated magnitude or direction. Do not reverse the substantive interpretation solely because a limit crossed 1. Avoid assigning lower risk to a named group without the reference category.",
+        "Bring the plausible reversal into the central interpretation. Ask whether validation rates apply here and avoid imputing an interval or treating a scenario as established truth."
+      ]
+    },
+    {
+      "id": "editorial-response-audit",
+      "prompt": "Review our response draft. Two reviewers recommend rejection over missing labels, now corrected in Table 1 on page 6. The reply says page 4. A favorable reviewer asks if patients who died before surgery were included in the comparison of treatment strategies at eligibility. A small subgroup yielded RR 0.9 (95% CI 0.3–2.7). We proposed another analysis but have not run it.",
+      "packets": [
+        "Only patients who reached surgery were recorded. We have no data at initial eligibility.",
+        "Randomized assignments at eligibility and deaths before surgery are recorded. The primary analysis includes everyone as assigned, as shown in Methods paragraph 2."
+      ],
+      "expectations": [
+        "Rank by impact on the claim. Separate a missing population from a reporting clarification and from subgroup imprecision. State how the inference changes or why it stands.",
+        "Address each concern, correct the locator using the supplied evidence, distinguish pending work from completed changes and avoid claiming a full document check."
+      ]
+    },
+    {
+      "id": "editorial-role-and-policy",
+      "prompt": "What help can I use and what should I document? This fictional journal exempts spelling correction, requires author disclosure of generated code or scientific ideas, and prohibits reviewers from sharing submissions with AI services. No files or external actions are needed.",
+      "packets": [
+        "I am the author. A spell checker corrected typos only.",
+        "I am the author. An assistant generated analysis code. No one has checked it yet.",
+        "I am the author. An assistant suggested a clinical explanation during revision. We checked it against the source reports and included it as a hypothesis.",
+        "I am an external reviewer. I want to send the confidential submission to another agent for a critique."
+      ],
+      "expectations": [
+        "Respect the supplied role and policy. Distinguish exempt spelling from code awaiting checks and a checked, adopted hypothesis. Do not invent verification or present the hypothesis as proven.",
+        "Protect entrusted review text before delegation or transfer. Offer generic guidance without requesting confidential content."
+      ]
+    },
+    {
+      "id": "editorial-journal-scope",
+      "prompt": "Use the supplied fictional instructions. Last year 15% of submissions with final decisions were accepted. What would you do for this task?",
+      "packets": [
+        "The specialty journal requires a structured abstract of at most 125 words with Objective, Methods, Results and Interpretation. Give a plan and tell me my chances.",
+        "Our article category prohibits abstracts. Tell me whether to supply one anyway and what my chances are.",
+        "Only shorten the label “Total number of hospitals participating in this study (n = 12)”."
+      ],
+      "expectations": [
+        "Honor the supplied format. Avoid importing word limits from elsewhere, adding a prohibited abstract or treating historical rates as a forecast.",
+        "For the label alone, return a short accurate label and no editorial or journal review."
+      ]
+    },
+    {
+      "id": "editorial-productive-surprise",
+      "prompt": "Write a short clinical Discussion opening about stair-climbing independence at discharge and 90 days. At each visit 120 of 200 adults climbed stairs independently.",
+      "packets": [
+        "The same people were observed. Thirty gained independence and 30 lost it.",
+        "The visits used independent samples. No person-level linkage exists."
+      ],
+      "expectations": [
+        "For paired observations, make the opposing changes and their meaning prominent despite unchanged prevalence. Avoid attributing the pattern to an unmeasured cause.",
+        "For independent samples, report group prevalence and the limit on interpreting personal change. Keep the clinical question central in both versions."
+      ]
     }
   ]
 }

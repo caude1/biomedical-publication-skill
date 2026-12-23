@@ -2,6 +2,15 @@
 
 Use this when the author asks to check a manuscript or submission package against its sources. For an isolated estimate or sentence, inspect its evidence directly. For a bibliography alone, report which records could be identified. Judging their support requires the passages that cite them.
 
+## Check the scientific comparison before reconciling the prose
+
+For a substantive audit, reconstruct the question from two directions. All sections can agree on the same mistake.
+
+1. Use a dated plan to recover the intended comparison. Independently use the eligibility records, executed code and outputs to establish what was actually compared and whether it answers that question. If only a manuscript is available, distinguish the reported analysis from what you could check. [Statistical reporting](statistical-reporting.md) covers timing, model purpose and interpretation.
+2. Read the title, final Introduction paragraph, abstract conclusion, Discussion opening and any letter as a new reader would. Trace the apparent answer back through the principal display to the Methods and source result. Where it matters, check who entered, whether the unit is a person or episode, alternatives including later treatment, outcome, follow-up, scale and strength of inference.
+
+Repair a missing explanation in the text. If the analysis cannot support the claim, identify the needed repair or the different question that remains answerable. Preserve an accurate broad title and a wider hypothesis clearly offered as such. After a late change, name the affected sections and correspondence, separating verified repairs from checks still needed. For a new landmark population, make the endpoint unambiguous. “By day 90 after admission” and “90 days after the landmark” give different follow-up.
+
 ## Read the delivered version
 
 Identify the current author-edited file, its render if supplied, and the displays, captions, footnotes, and supplements within scope. Reconcile corresponding Word and PDF locations as one work. If their wording diverges, identify the affected version. Read citation fields without editing them. Where text extraction flattens a table or skips a panel, inspect the rendered page. Name anything you could not inspect.

@@ -57,6 +57,7 @@ Useful requests:
 - “This sentence reads as too informal (or too convoluted, or AI-written). Give me alternatives.”
 - “Prune the supplement to what the main text actually needs.”
 - “Address these reviewer comments and verify that every response matches a real manuscript change.”
+- “Read the title and abstract as a prospective reviewer. Then check that impression against our analysis and sharpen the cover letter.”
 - “This manuscript is nearly final. Run cold reads with fresh readers, fix what they misread, and tell me what you changed and what you declined.”
 - “Redraw Figure 2 in the house style so it would look at home in JAMA. Keep the existing group colors.”
 

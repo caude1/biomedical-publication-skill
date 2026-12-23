@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.12.0 (2026-12-23)
+
+Near submission, one fresh reader can see just the title and abstract. The coordinating agent checks the study independently to tell whether the abstract hid an important finding, the comparison needs repair or another readership would benefit more. A replication that changes what clinicians can expect can carry the paper.
+
+The publication and audit skills now trace early events and later treatment through the analysis, check which model coefficients support causal claims and explain how much a limitation could change the conclusion. Cover letters lead with the evidence. Replies to reviewers distinguish fixable omissions from missing information and point to the actual revisions. The suite also distinguishes an author's own drafts from confidential material received for peer review.
+
+**How to use it**
+
+- “Would a reviewer understand the contribution from my title and abstract alone?”
+- “Check whether the analysis answers the question we ask in the paper.”
+- “Write the cover letter around the finding that would change a clinician's expectations.”
+- “Audit our response letter against the revised manuscript and flag any promises we haven't fulfilled.”
+
 ## 1.11.0 (2026-12-12)
 
 Fresh readers now describe what they understood before suggesting changes. The suite finds the first misleading cue, checks definitions across text and displays, and cuts leftover defenses while keeping meaningful qualifications beside the findings. It preserves surprising results that readers understood correctly.

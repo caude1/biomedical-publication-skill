@@ -17,12 +17,12 @@ Read this before steps 4 and 5. Judge whether the analysis is sound, then ask wh
 
 ## 1. The question and the central claim
 
-Write the question in plain words: population, exposure or intervention (or predictor), comparator, outcome, time horizon, and the number that answers it (the estimand). Then ask:
+Reconstruct the intended question from dated plans and the actual comparison from the code and outputs. In plain language, who entered, what was compared, which outcome mattered, over what period, and what quantity was the study meant to estimate (the estimand)?
 
 - **Is the question the one the analysis answers?** The common failures are a causal question paired with an associational analysis, an individual-level question asked of aggregate data, and a prediction question answered with an explanatory model.
 - **What is the larger question these findings illuminate?** Examine whether an underlying process brings together several findings, an unexpected pattern exposes a gap in the usual account, or the same pattern appears in distinct settings. Specify the empirical question the analysis can answer, then develop the larger interpretation from it. Propose material changes of frame or primary analysis for the user's decision.
-- **What is new?** Ask what this study changes about how a reader understands the phenomenon, which expectations it challenges, or what people would investigate or do differently. A meaningful change in understanding can justify the contribution even when practice stays the same.
-- **Who says what the study is?** Dated protocols and plans establish what was intended; data and executed code establish what was done. A manuscript, README, or `SAP.md` written by an earlier agent can be retrospective or simply wrong. When the code and the paper disagree (a denominator the paper calls "trials" that includes observational studies, say), the intended question and eligibility criteria decide whether the code, the wording, or both are wrong. Correcting wording to match the established question is a repair; changing the question is a reframing.
+- **What would change a reader’s mind?** A replication may resolve conflicting estimates or show whether a finding travels to a population that matters. Explain what readers could infer before this study and what they can infer now, even when practice stays the same.
+- **What needs repair?** A retrospective plan or manuscript may misstate the intent. If the text calls every study a trial but the code includes observational studies, use the intended eligibility criteria to decide whether the code, wording or both need repair. Changing the question is a reframing.
 - **Don't lock onto a frame.** Compare two or three framings (the inherited one, the one the strongest result suggests, the one a clinician would care about) before settling. Early frame-lock is a characteristic failure of agent-run research. Nothing obliges the audit to approach the problem the way the original analysis did; for a consequential choice, generate genuinely different approaches and compare them before recommending one.
 - **Build on what was approved.** When coauthors or a PI approved an earlier version, its framing, structure and wording are an asset. Keep what the evidence still supports, change what it does not, and say why each change was needed.
 
@@ -32,9 +32,9 @@ For each substantive decision, ask three things. Was it right? Is there a clearl
 
 | Decision | What goes wrong | Alternatives that are often clearly better |
 |---|---|---|
-| Design | Causal question with no explicit comparison; time zero undefined | Emulate the target trial: align eligibility, assignment, and time zero |
-| Population | Exclusions that depend on exposure or outcome; survivors only | Restate eligibility at time zero; add the excluded group back in |
-| Exposure | Measured after the outcome, or after time zero (immortal time) | A landmark or time-varying exposure definition |
+| Design | Causal question with no explicit comparison | Specify feasible alternatives and the assumptions needed to estimate their effects |
+| Population | Selection based on future exposure, survival or outcome | Recover the eligible population at entry where possible and assess who was missed |
+| Exposure | Future treatment used to classify earlier follow-up | Trace treatment and events against each strategy below |
 | Outcome | Ascertainment differs by exposure; competing events ignored | Cumulative incidence with competing risks; a validated definition |
 | Covariates | Mediators or colliders adjusted; arbitrary categories | An adjustment set from a causal diagram; splines for continuous confounders |
 | Model | Poisson on overdispersed counts; a linear model on a bounded outcome | Negative binomial or quasi-Poisson; a model matched to the outcome type |
@@ -42,9 +42,18 @@ For each substantive decision, ask three things. Was it right? Is there a clearl
 | Missing data | Complete-case analysis with substantial, informative missingness | Multiple imputation with the outcome in the model |
 | Subgroups | Separate p-values compared | One interaction test, justified in advance |
 | Prediction | Discrimination only; no internal validation | Bootstrap optimism correction, calibration, and a decision curve |
-| Presentation | Relative effects only; units nobody thinks in | Absolute risks or rates beside ratios; effects per clinically meaningful unit |
+| Presentation | Relative effects alone or unfamiliar units obscure the clinical stakes | Use meaningful units. Where estimable, pair relative effects with absolute risks for the same population, comparison and horizon. Give uncertainty for the difference itself |
 
-Do not record alternatives that would merely also be defensible. The register is for choices that were wrong or clearly improvable.
+Record choices that were wrong or clearly improvable. Use the alternatives as leads to investigate.
+
+### When treatment can start during follow-up
+
+Trace two histories through the actual code. For example, compare starting within a week with deferring for at least a week. Locate eligibility, strategy assignment, time zero, follow-up and any allowed delay. Track which group receives each event and day at risk, including censoring. If people can enter repeatedly, check how the analysis accounts for that dependence in its uncertainty estimates.
+
+- A patient eligible Monday plans to start Friday and has an event Wednesday. Just before the event, either strategy still fits this history. How does the analysis count the event under each? Check for classification by future treatment. Calling the wait immortal for this endpoint requires that the event would have prevented entry into the treated group.
+- A second patient starts during week two. Deferring for one week allows this. Sustained nonuse does not. Which comparison does the code implement, and how does it handle departures from the strategy?
+
+A landmark analysis asks about those still eligible at a later date. Name that population and the early outcomes it excludes. A time-varying exposure can reallocate person-time but still leave confounding unresolved. If entry dates, untreated people or early outcomes are missing, identify which question remains answerable and whether it requires a new analysis. Relabeling a biased estimate as descriptive cannot recover the missing comparison.
 
 ### Construction choices must be airtight
 
@@ -64,13 +73,13 @@ The choices that build the analysis (which variables define the groups or enter 
 
 ## 3. The first objection
 
-Name the objection a knowledgeable reader in this field raises first: confounding by indication, reverse causation, selection into the cohort, exposure misclassification, a secular trend, and so on. Then:
+Identify the most credible challenge to the main interpretation and what would settle it. Consider whether a different comparison, such as an active comparator or a within-person analysis, addresses that threat more directly than further adjustment. Check whether the design already addresses it. Separate a reporting gap, an imprecise estimate and a missing observation essential to the comparison. Choose the most informative check for the actual threat.
 
-- Show that the design already answers it, or answer it with the one analysis that addresses it most directly. A design-based answer (a negative-control outcome, an active comparator, a within-unit comparison, a lag structure) persuades more than another covariate.
-- Where you can, turn it into a number: an E-value for unmeasured confounding, a tipping point for missing data, or a quantitative bias analysis for misclassification. One precise number replaces a paragraph of hedging.
-  - **E-value:** E = RR + sqrt(RR x (RR - 1)), after inverting an RR below 1. Report it for the confidence limit nearest the null as well as for the estimate. Apply it to an OR or HR directly only when the outcome is rare; otherwise convert first. Compute it because unmeasured confounding is the first objection, not by reflex. An automatic E-value stands in for thinking about the specific confounder a reader has in mind.
-  - **Negative control:** it must share the exposure's confounding structure and have no causal path to the outcome. It detects bias; it does not size it.
-- If it cannot be answered and it undermines the central claim, the claim changes (a reframing) or the flaw is fatal.
+- **Quantify plausible bias.** Use validation data, observed missingness or relevant external evidence to bound assumptions. Check that validation rates apply to this population, measurement process and period. Account for uncertainty in those rates. Show which scenarios would change the clinical conclusion. Establish the conditions for any claimed direction of misclassification bias. If inputs are unavailable, name the missing information and what it could change.
+- **Negative controls.** Choose one only when it plausibly shares the suspected source of bias. Explain why the exposure should leave a negative-control outcome unaffected, or why a negative-control exposure should leave the study outcome unaffected. For a control exposure, trace indirect paths through the main exposure. Explain how to account for the main exposure without creating new bias. Specify the concerning pattern and whether the interval is narrow enough to distinguish it. A near-null estimate speaks only to bias this control could detect. An association may also reflect a failed control assumption.
+- **Unmeasured confounding.** An E-value describes a threshold for confounding to explain an association. It cannot tell how common or strong the actual confounder is. For a risk ratio R, invert values below 1 and use E = R + sqrt(R × (R − 1)). Repeat for the confidence limit closest to 1, using E = 1 when the interval includes 1. For odds or hazard ratios, justify any approximation or conversion to the risk-ratio scale.
+
+If a concern defeats a specific claim, identify what survives and what needs redesign (section 10).
 
 ## 4. Unexploited strength
 
@@ -93,7 +102,7 @@ These are places to look, not a checklist. Each lead becomes a candidate only if
 - **Variables collected but never used** (`python3 $S/column_usage.py --root _audit/work --profile`), especially ones that measure a mechanism, a dose, a timing, or a better-measured version of the exposure or outcome.
 - **Subgroups with a mechanistic or clinical reason to differ,** tested with an interaction. Never a sweep.
 - **Outcomes collected but unanalyzed,** or a more clinically meaningful version of the outcome.
-- **Dose-response and timing.** A gradient or a sensible lag strengthens the causal reading more than another adjustment does.
+- **Dose-response and timing.** Ask whether the timing or gradient helps distinguish competing explanations, including selection into treatment.
 - **Mechanism,** through mediation only when the temporal order and assumptions hold.
 - **Alternative framings** of the same data that answer a more interesting question.
 - **Secondary hypotheses** the data test cleanly.
@@ -114,13 +123,15 @@ For each substantive new analysis, write the earn-its-place statement (question,
 
 ## 7. Robustness that earns its place
 
-Run one or two checks, each aimed at a specific threat to the identification or measurement of the central estimate. A check shows how much the conclusion depends on a choice; it does not decide which choice is right. If a check moves the estimate a lot, report the dependence plainly and decide the primary analysis on scientific grounds (a change of primary analysis is a recommendation for the user). A check earns its place only if you can answer yes to all three of these questions (Morris, Kahan and White's test for sensitivity analyses):
+Run one or two checks, each aimed at a specific threat to the identification or measurement of the central estimate. A check shows how much the conclusion depends on a choice; it does not decide which choice is right. If a check moves the estimate a lot, report the dependence plainly and decide the primary analysis on scientific grounds (a change of primary analysis is a recommendation for the user). For a sensitivity analysis of the primary estimate, ask all three questions (Morris, Kahan and White's test for sensitivity analyses):
 
 1. Does it answer the same question as the primary analysis?
 2. Could it reach a different conclusion?
 3. If it did, would there be genuine uncertainty about which result to believe?
 
-An analysis that fails the first question is a secondary analysis with its own question, and it must earn its place on those terms. One that fails the second or third changes nothing you would write.
+A different question deserves assessment as a secondary analysis. A negative control serves a separate purpose by probing a possible bias. Judge it by the assumptions in section 3.
+
+Compare magnitude, precision and compatibility with clinically material effects. If an interval just crosses the null, report any change to a formal decision and judge the scientific implication separately. Before attributing a shift to timing, check whether the population, target or scale also changed. A hazard ratio and a risk ratio answer different questions.
 
 - **Review the existing battery, not only what to add.** Recommend which inherited checks to drop, narrow, or keep in reserve; a paper with fewer, sharper checks reads as more confident. A check run only to answer an internal or anticipated reviewer question, with an inert result, stays in the register and the report, not in the paper, unless a plan or reporting guideline names it.
 - **Change one assumption per check.** When several change at once, a shift cannot be traced to its cause.
@@ -151,7 +162,7 @@ Use the available tools (PubMed, scite, paperclip, web search) to answer three q
 
 Look also for work that explains a different part of the pattern, including across neighboring clinical or scientific fields. Verify the specific findings you bring together. The explanation tying them to this study may be new and should be presented as the authors' interpretation or hypothesis.
 
-Cite only what you retrieved, check for retractions and corrections, and verify every DOI or PMID. Claim "first" only after a search that supports it, and then state it plainly ("no previous study has…").
+Cite only what you retrieved, check for retractions and corrections, and verify every DOI or PMID. Describe what the study adds to the closest evidence. Claim priority only when it matters and the search supports it.
 
 ## 10. Fatal flaws and salvage
 
@@ -163,7 +174,7 @@ A flaw is fatal when the central finding is invalid and no fix or redesign withi
 - data that do not contain the population the question is about;
 - an "effect" that is an artifact of how the data were built.
 
-Attempt the fix before declaring the flaw fatal. If the corrected analysis still supports a real claim, even a weaker one, the flaw is not fatal; the framing changes.
+Try a feasible repair before declaring a claim unrecoverable. Distinguish losing the original claim from losing the scientific contribution. Explain how a repair changes the estimate, uncertainty or interpretation.
 
 Start with the clinical or scientific question that remains worth answering. Look for a credible descriptive finding that changes an expectation, a different question the same data can answer, or a feasible new observation that could settle the most consequential uncertainty.
 

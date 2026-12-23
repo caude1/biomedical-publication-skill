@@ -34,12 +34,12 @@ Rewriting shifts expressed certainty, usually upward, and the shift compounds ac
 | Claim | Evidence (estimate, interval, n; source file and locator) | Verb the design supports | Tier | Appears in |
 |---|---|---|---|---|
 
-**Verb ladder.** Use the strongest rung the design reaches, and use it without apology.
+**Match the verb to the question.** Use the strongest wording the design supports.
 
 - *Observed quantity:* "was", "occurred in", "rose from X to Y".
 - *Association* (observational data without an identifying design): "was associated with", "was 40% higher among".
 - *Prediction:* "predicted", "discriminated (AUC 0.81)", "was well calibrated".
-- *Effect* (randomization, or a quasi-experimental design whose identifying assumptions you state): "reduced", "increased", "caused".
+- *Effect* (a defensible causal comparison, with the relevant assumptions justified and the analysis aligned to it) uses verbs such as "reduced" or "increased".
 - *Proposed explanation:* use language such as "we propose" or "one explanation is" when a pattern and relevant prior evidence motivate an untested account. Develop it in the Discussion by connecting the observations it explains. Where useful, name the rival or a prediction that would distinguish the account. Clinical, care-process, physiological, or epidemiologic explanations can carry the argument. Give a biological pathway space when the findings or prior evidence give it a reason to be there. State an established mechanism at the strength its direct evidence supports.
 
 **Tiers.** One central claim (two at most), the supporting claims that make it convincing, and secondary results reported briefly. Give narrative weight by importance, not by the number of analyses behind a result.
@@ -67,7 +67,7 @@ Rewriting shifts expressed certainty, usually upward, and the shift compounds ac
 | "…which may reflect limited power." | Delete. The interval already shows the precision. |
 | "It is important to note that…", "It should be noted that…" | Delete the frame and say the thing. ("Notably," and "Importantly," are acceptable discourse markers; judge the sentence they open.) |
 | "We were able to demonstrate…", "This study sought to explore…" | "We found…", "We tested whether…" |
-| "To our knowledge, this is the first study to…" | If your literature search supports it: "No previous study has…". Otherwise cut it. |
+| "To our knowledge, this is the first study to…" | State what the finding adds to the closest evidence. Retain a priority claim only if it matters and the search supports it. |
 | "Further research is needed to confirm these findings." | Cut, or name the one study that would settle the open question and why. |
 | "appeared to be possibly associated" | "was associated" |
 | Methods narrating implementation ("identifiers were read as character values, headers normalized before field resolution") | Move it to code comments or the data documentation. The paper keeps what a reader needs to reproduce or judge the analysis. |
@@ -81,10 +81,10 @@ A “zombie hedge” can be an assertion. “The study never sought to evaluate 
 
 ## 5. Where caveats go
 
-- **One Limitations paragraph** near the end of the Discussion, usually three to six sentences. Each names a specific limitation, the direction and rough size of its likely effect when known (as STROBE asks), and, in a clause, what the analysis did about it. Biases too small to matter need no sentence. No boilerplate ("the retrospective design") unless you name the actual threat it creates. Do not list problems the audit fixed. Do not end the paper on limitations.
+- **Group limitations** near the end of the Discussion. Name the threats that matter, how the study addressed them and the uncertainty that remains. Give direction and plausible size where supported. Close on the scientific finding.
 - **Test the abstract independently.** Preserve consequential limits and required disclosures. Replace a stock warning with the specific observation the design permits.
 - **A qualification that changes what a claim means is not a caveat.** Build it into the claim ("among patients aged 65 and older, …") and move on.
-- **Replace a vague caveat with a number when an analysis earned its place:** an E-value, a tipping point for missing data, a negative-control result, a bound. "An unmeasured confounder would need a risk ratio of at least 2.6 with both treatment and outcome to explain the association away" is a confident sentence about robustness; "residual confounding cannot be excluded" is a hedge.
+- **Explain what the check establishes.** Give the plausible range or tipping point and whether it changes the interpretation. Distinguish assumptions from observations. A narrow negative-control interval can address a particular concern. A wide one may leave even that concern open. See `science.md`, section 3.
 - **Reporting obligations are not hedges.** Deviations from a registered protocol or SAP, exclusions, and missing-data handling are reported plainly in Methods.
 
 ## 6. Methods at the reader's level
@@ -111,9 +111,9 @@ Do this review by reading every sentence in context, not with a phrase scan. Whe
 - **Read the whole draft before editing.** A sentence built for rhetorical shape is disproportionately likely to misstate the result; a "key finding" that names a secondary endpoint is an accuracy finding, and it goes into the report, never a silent fix.
 - **Invent nothing.** The fix for a vague sentence is a specific one, and the specific comes from `_audit/work/results`, a retrieved source or the user. Where a number or citation is missing, write `[DATA NEEDED: what]` and list it in the report.
 - **Constructions carry claims.** Superlatives, rankings, scope words ("all", "only", "each"), simultaneity, negations and hedge conditions survive the rewrite claim by claim, alongside the claim list in section 2.
-- **Newcomer read.** The rewrite, the README and the docs are written right after the audit changed the project, which is exactly when prose leans on a version the reader never saw: "the corrected cohort", "the revised exposure definition", "now", "no longer", "after the fix", a Methods paragraph that explains how an error was repaired instead of what the procedure is. Hand the final text alone to a fresh subagent that never saw the original and fix every point it raises. Analytic history belongs in `docs/CHANGELOG.md` and the report, not in the paper.
+- **Newcomer read.** The rewrite, the README and the docs are written right after the audit changed the project, which is exactly when prose leans on a version the reader never saw: "the corrected cohort", "the revised exposure definition", "now", "no longer", "after the fix", a Methods paragraph that explains how an error was repaired instead of what the procedure is. Analytic history belongs in `docs/CHANGELOG.md` and the report, not in the paper.
 
-Read the slots where staging concentrates (title, headings, abstract conclusion, Discussion opener, the last sentence of each Discussion paragraph, figure titles) with a reader that did not write them: a subagent given the draft and the guide, or, if none is available, say in the report that the read was not independent.
+When permitted and available, give a fresh reader only the draft and guide. Otherwise read it yourself and acknowledge that the read was not independent. Pay particular attention to titles, headings, the abstract conclusion, the Discussion opener and paragraph endings. Check concerns against the evidence and fix consequential misunderstandings.
 
 The report and your message to the user get the same review. Lead with findings and their numbers, label sections plainly, and keep verdict-shaped headings and certainty adverbs out of both.
 
@@ -121,8 +121,8 @@ The report and your message to the user get the same review. Lead with findings 
 
 1. Run `python3 $S/hedge_lint.py <draft>` to find passages worth reading. Ignore the placement fraction as an editing target. Remove a potential defense mentally. Keep what changes the inference or fulfills reporting obligations, including qualifications the reader might never think to request. Read unflagged statements for defenses of abandoned ideas too.
 2. `python3 $S/trace_numbers.py --doc <draft> --outputs _audit/work/results`: no unmatched numbers.
-3. Every verb matches the claim list. There are no silent upgrades.
-4. Methods match the code.
+3. After a material revision, read the affected title, objective, abstract, principal display, Discussion and any letter against the updated claim list. Check each verb and repair any unintended change in the implied comparison, population or conclusion. A broad title and an explicitly proposed explanation can both remain accurate.
+4. Check the Methods against the executed code and the revised estimates and intervals against their outputs.
 5. `publication_text_lint.py` from publication-artifact-refiner, if installed, for process leakage and filler.
 6. In the register review in section 8, check that every reported observation has a source, the argument explains how the findings fit together, and hypotheses remain recognizable as hypotheses. Read the draft as the newcomer will see it.
 7. Read the abstract alone, cold. Within its results and conclusion, a reader knows what was found and why it matters.

@@ -20,16 +20,22 @@ Write entries for substantive new analyses before running or delegating them. Fi
 Every decision rule names the result that would weaken or overturn the claim, not only the one that would support it. A sensitivity result shows how much the conclusion depends on a choice. It never makes the alternative the new primary analysis by itself: that choice is made on scientific grounds, and if it changes the primary analysis it is a reframing the user decides.
 
 ```markdown
-### A2. Does the association hold when exposure is measured at diagnosis rather than at baseline?
-- Why it earns its place: exposure timing is the first objection a clinical reader raises. If the
-  estimate holds, the central claim no longer depends on the baseline definition.
-- Decision rule: estimate within the original interval, same direction -> one sentence of support in
-  Results. Direction flips or the estimate halves -> the finding depends on exposure timing; work out
-  which definition matches the study question (a change of primary definition is a recommendation
-  for the user) and report the dependence plainly either way.
-- Status: run before results were seen (_audit/work/analysis/sandbox/04_exposure_timing.R)
-- Result: HR 1.49 (1.18 to 1.88) vs 1.52 (1.21 to 1.91) originally.
-- Consequence: one sentence in Results; no change to the central claim.
+### A1. How does mortality by marker group vary over the first year after enrollment?
+The original question concerns the full year. A secondary analysis will describe the first
+30 days and the rest of that year among day-30 survivors. The clinical rationale is the intensive
+follow-up period ending at day 30. Hold the enrollment groups and adjustment set fixed.
+
+Before fitting, plan to report both intervals regardless of direction. If the later estimate
+allows an important excess, leave persistence open. A claim that the association differs
+over time needs a direct comparison. Reassess the question if the population or clock changes.
+
+Registered during the audit before running _audit/work/analysis/sandbox/04_periods.R.
+High versus low marker at enrollment, hazard ratios with 95% confidence intervals
+- Days 1–30, 2.10 (1.50–2.94).
+- Days 31–365 among day-30 survivors, 1.08 (0.79–1.48).
+
+Lead with the early association. Keep the full-year estimate and the uncertain later
+association. Present the period analysis as exploratory.
 ```
 
 If an analysis cannot be run as registered, its result is "could not be run as registered", with the reason. Do not substitute a different analysis under the same entry.
@@ -58,8 +64,8 @@ The same chain, as the paper will now tell it. Then:
 ### How and why it changed
 | Element | As found | Updated | What changed it |
 |---|---|---|---|
-| Population | all 1,240 enrolled patients | the 1,108 eligible at time zero | F2: 132 patients entered after follow-up had started (immortal time) |
-| Pivotal finding | exposure associated with higher 1-year mortality (HR 1.57) | the excess risk is concentrated in the first 30 days (HR 2.10), with none after 90 days | F1 (deduplicated join), A2 (landmark analysis) |
+| Population | patients at diagnosis | 4,106 patients alive at enrollment | F2. For 132 later entrants, counting time from diagnosis credited survival required to enter the registry. Deaths before enrollment were unavailable. |
+| Pivotal finding | high marker associated with higher mortality from diagnosis (HR 1.57) | higher mortality hazard in the first 30 days after enrollment (HR 2.10, 95% CI 1.50–2.94). Among day-30 survivors, the later association remained uncertain (HR 1.08, 95% CI 0.79–1.48) | F1 and F2, then A1. Retain the corrected full-year estimate. |
 
 Promoted, subordinated, or dropped: one line each, with the reason.
 
@@ -73,8 +79,8 @@ A numbered list of decisions. For each: what you recommend, what it changes in t
 user loses by declining, and which other decisions it depends on. Adopting the updated narrative usually
 comes first.
 1. Adopt the updated narrative (a reframing): yes. Changes the title, abstract, and Discussion opener.
-2. Apply fixes F1-F3: yes. Moves the numbers listed under Accuracy.
-3. Add analyses A1-A2 to the pipeline: yes. They carry the new pivotal finding.
+2. Correct the join (F1) and approve the switch to prognosis from enrollment (F2).
+3. Include A1 as an exploratory analysis alongside the primary comparison.
 4. Reorganize the repository (proposal/reorg_plan.csv): yes.
 5. Replace the abstract and changed sections with the drafts in proposal/: yes.
 6. Documentation: README, docs/, agent instructions.
@@ -84,7 +90,7 @@ Explain what the investigator wants to learn and what the study actually measure
 
 | Decision | What was done | Verdict | Better alternative (if clearly better) | Action | Rationale |
 |---|---|---|---|---|---|
-| Missing BMI | Complete-case analysis (31% dropped) | Replace | Multiple imputation with the outcome and the predictors of missingness in the model | Adopted in the working copy; complete-case kept as one sentence | Patients missing BMI died more often (12% vs 7%), so complete-case estimates are biased unless missingness is unrelated to the outcome given the covariates. Imputation assumes instead that missingness depends only on recorded variables (MAR); recorded variables (site, year) predict it well, which makes that assumption plausible, though no test can prove it. |
+| Missing BMI | Complete-case analysis excluded 31% | Investigate selection | Compare with a justified imputation model and examine departures from its assumptions | Check the missingness process by site and year | Mortality was 12% among those missing BMI and 7% among those with recorded BMI. That difference alone establishes neither bias in the adjusted comparison nor the validity of imputation. |
 
 ## Accuracy and repairs
 Reproduction chain, one line per run:
@@ -95,7 +101,8 @@ Reproduction chain, one line per run:
 
 | # | Problem | Bin / status | Fix | Effect on results |
 |---|---|---|---|---|
-| F1 | Left join duplicated 212 patients | Fixable, fixed in work/ | Deduplicated before the join | N 4,318 -> 4,106; HR 1.57 -> 1.52 |
+| F1 | Join produced 212 extra rows | Fixed in working copy | Restore one marker record per patient at enrollment | 4,318 rows to 4,106 patients. HR 1.57 to 1.52 before correcting time zero |
+| F2 | Marker measured at entry, pre-entry survival counted from diagnosis | Proposed change of question | Compare marker groups from enrollment | Full-year HR 1.44 (95% CI 1.16–1.79). This cannot establish prognosis at diagnosis. |
 
 Reported numbers that change: each one, old -> new, with its source cell.
 
@@ -134,14 +141,12 @@ This entry is what survives the workspace, so it carries the honest record: what
 
 ```markdown
 ## <YYYY-MM-DD>: senior investigator audit
-- Narrative: "exposure associated with higher 1-year mortality" -> "excess risk concentrated in the first
-  30 days". Adopted at the user's decision.
-- Fixed: duplicated patients removed before the join (N 4,318 -> 4,106; HR 1.57 -> 1.52); immortal time
-  removed by starting follow-up at eligibility.
-- Substantive analyses run during the audit, with their actual planned or retrospective status (register in
-  archive/audit_<YYYY-MM-DD>/analysis_register.md): A1 exposure at diagnosis (HR 1.49; one sentence in
-  Results); A2 landmark analysis (adopted, carries the narrative); A3 negative-control outcome (HR 1.02;
-  not reported in the paper).
+- Adopted prognosis from enrollment. The early mortality association merits attention.
+  Its persistence among day-30 survivors is uncertain.
+- Removed 212 extra rows from the join (HR 1.57 to 1.52). Comparing high versus low marker
+  from enrollment changed the question (4,106 patients, full-year HR 1.44, 95% CI 1.16–1.79).
+- A1 was registered during the audit and remains exploratory. Both periods appear in Results.
+  See archive/audit_<YYYY-MM-DD>/analysis_register.md for estimates and decisions.
 - Reorganized: 19 files moved, 18 archived (archive/file_moves.csv); the audit's record, with prior
   versions of edited files, in archive/audit_<YYYY-MM-DD>/.
 - Declined: renaming the manuscript folder.
@@ -166,7 +171,7 @@ Add to the project's agent instructions (`AGENTS.md` or its equivalent), ten lin
 
 ```markdown
 ## Settled decisions (audit <YYYY-MM-DD>; see docs/CHANGELOG.md)
-- Narrative: the excess mortality is early (first 30 days), not sustained.
-- Follow-up starts at eligibility; patients enrolled after that are excluded.
+- Describe the early mortality association and uncertainty about later hazards among survivors.
+- Include all registry participants from enrollment, when the marker was measured.
 - Not pursued, deliberately: age-stratified headline models; facility-size exposure.
 ```

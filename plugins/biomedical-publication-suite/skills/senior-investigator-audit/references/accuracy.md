@@ -168,17 +168,17 @@ Then search the code for the errors below, exhaustively. Most earlier-agent erro
 - Stepwise selection.
 - Post hoc power.
 - Adjustment for mediators or colliders.
-- Covariate coefficients read causally (the "Table 2 fallacy").
+- Adjustment coefficients promoted to independent causal effects (the Table 2 fallacy). Each causal claim needs its own comparison and justification for identification, including the adjustment set. Preserve legitimate prediction uses and separately justified secondary effects.
 - Repeated measures or clustering ignored.
 - Regression to the mean in change scores.
 
 **Observational cohorts**
-- Immortal time from an exposure defined after time zero.
+- Earlier follow-up assigned using later treatment. Trace whether early events prevent classification as treated, disappear or shift groups (see the two histories in `science.md`, section 2).
 - Prevalent-user bias.
 - Confounding by indication.
 - Selection that depends on the outcome.
 - Competing events handled with 1 minus Kaplan-Meier.
-- Eligibility, treatment assignment, and time zero misaligned relative to the target trial.
+- Eligibility, strategy assignment and follow-up out of alignment, or a landmark analysis presented as applying to everyone eligible at the original time zero.
 
 **Survival**
 - Proportional hazards untested where it matters.

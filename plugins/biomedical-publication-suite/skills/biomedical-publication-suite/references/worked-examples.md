@@ -148,15 +148,15 @@ A clinical reader takes a count of specifications as a sign of a search for sign
 
 A reader who starts at the Discussion learns the design, the population, the comparison, the few numbers the argument rests on, and what they mean. The draft makes that reader return to the Results.
 
-## A bias that makes the estimate conservative
+## What the roster can tell us about misclassification
 
-**Source.** Staffing periods were assigned from monthly rosters, so referrals in a month with a midmonth staffing change could be assigned the wrong period. The assignment was made without reference to attendance.
+**Source.** Monthly rosters identified staffing periods without reference to attendance. Exact dates of midmonth changes were unavailable.
 
 **Draft (Limitations).** “Staffing periods may have been misclassified.”
 
-**Revision (Discussion, where the staffing result is interpreted).** “Because staffing periods were assigned from monthly rosters without reference to attendance, any misclassification would be expected to bias the association toward the null, so it is unlikely to explain the association and may understate its size.”
+**Revision (Limitations).** “Monthly rosters could assign referrals made after a midmonth staffing change to the previous staffing period. We lacked the change dates needed to determine how often this occurred or how it affected the comparison.”
 
-Nondifferential misclassification of a binary exposure weakens an association in expectation, so here it argues against misclassification as an explanation of the finding rather than casting doubt on it. Make this argument only when the direction is established, and never for a null or equivalence conclusion, which attenuation would favor. If the misclassification could depend on the outcome, the direction is uncertain and the point belongs in the Limitations.
+Assigning staffing periods without consulting outcomes does not show that errors were equally likely for attendees and nonattendees within true staffing groups. Daily records in a validation sample could show how many referrals would move between groups and how the comparison changes.
 
 ## A conclusion that stands alone
 
@@ -168,6 +168,28 @@ Some readers read only the conclusion. It restates the population, the findings 
 
 ## Cover letter and reviewer response
 
-**Cover letter, from the referral data.** “We submit ‘Booking and attendance after outpatient rehabilitation referral’ as a Brief Report. Attendance among patients who booked was higher after portal contact, yet a smaller proportion of portal-first referrals resulted in a booking. Following referrals from first contact to the visit gives outpatient services a way to identify where patients are lost to follow-up.” Use the venue's actual article type and explain the fit for its readership.
+**Cover letter, from the referral data.** “We submit ‘Booking and attendance after outpatient rehabilitation referral’ as a Brief Report. Among patients who booked, 80% attended after portal contact and 70% after telephone contact. A smaller proportion booked after portal contact (50% vs 60%), leaving similar attendance among all referrals (40% vs 42%). For outpatient services choosing where to intervene, the booking step changes how they should interpret attendance.” These are observed proportions. Use the venue's article type and report uncertainty for an estimated contrast when available.
 
 **Response, after the revised figure and legend were checked.** “We agree that the original legend left the denominator unclear. Figure 1 now shows attendance among all referrals and among patients with a booking, with counts for each channel. We also distinguish the two populations in the Results, paragraph 2.” Before making this claim in an actual response, reopen the delivered version and verify the figure and locator.
+
+**When the data cannot answer the reviewer.** Suppose enrollment began at surgery and the revised paper was checked. Replace “We expanded the limitations” with “Patients who died before surgery never entered the registry. We removed the comparison of treatment strategies at initial eligibility and now describe postoperative recovery among patients who underwent surgery (Abstract, Results paragraph 2 and Table 2). We withdrew the treatment recommendation (Discussion, final paragraph).” A plan for a future revision belongs in the author handoff.
+
+## What unchanged prevalence can conceal
+
+**Source.** A fictional replication confirms the discharge prevalence reported in earlier hip fracture cohorts and follows the same 200 adults to day 90. All were assessed twice. Of 120 initially independent, 30 lost independence. Of 80 initially dependent, 30 gained it.
+
+**Draft.** “Few studies have assessed recovery in this population. There was no significant change in independence.”
+
+**Abstract excerpt.** “Among 200 adults with hip fracture, the proportion who climbed stairs independently was 60% (120 of 200) both at discharge and at 90 days. Thirty gained independence and 30 lost it. Despite the stable proportion, stair-climbing ability changed for 3 in 10 patients.”
+
+**Cover letter excerpt.** “The proportion climbing stairs independently at discharge after hip fracture matched earlier estimates and remained unchanged at 90 days. Yet 60 of 200 patients changed status, including 30 who lost independence. For clinicians planning follow-up, an unresolved question is how to recognize those at risk of losing independence after discharge.”
+
+Verify the prior evidence and obtain uncertainty for any inferential comparison. The observations alone cannot establish a benefit of follow-up. With independent samples only the two proportions survive. Even with linked data, the two totals alone cannot reveal the transitions.
+
+## How much could missing follow-up change the conclusion?
+
+**Draft.** “Loss to follow-up may have influenced our findings.”
+
+**Revision.** “Of 90 patients assessed, 72 (80%) walked independently. Depending on the outcomes of the 10 missing patients, independence among all 100 participants could range from 72% to 82%.”
+
+These extremes leave a 75% benchmark unsettled. Sampling uncertainty is separate. These bounds are not a confidence interval. The calculation assumes a binary outcome defined for everyone. If someone died before assessment, first establish how the question handles death.

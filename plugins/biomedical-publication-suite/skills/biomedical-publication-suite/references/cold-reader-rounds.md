@@ -4,6 +4,8 @@ A cold read gives a near-final artifact to readers who have never seen the proje
 
 The coordinating agent owns the scientific decisions and the final files. Readers supply interpretations and suggestions. The coordinator decides what to do with them.
 
+Check authorization **before** creating or sharing reader copies. An author inviting scrutiny of their draft and an invited reviewer entrusted with another team's submission have different permissions. Confirm the role, journal policy where applicable, confidentiality terms and authorized destination, including subagents. A shared host alone does not establish permission. For restricted or uncertain external review, leave the submission out and offer general guidance. [Reviewer responsibilities](https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-reviewers.html)
+
 ## Prepare the reader's copy
 
 Freeze a read-only version of the artifact as the audience will encounter it. Share a manuscript with its figures and legends when that is the reading experience. Give a figure-first reader the rendered figure at intended size. Where useful and feasible, reveal the caption and then the manuscript only after the reader records each first impression. Preserve information embedded in the artwork and report what was visible. A reviewer of a table can receive the table and footnotes alone. For correspondence, identify the recipient's role and what they already know. Use versioned copies or equivalent stable identifiers so observations locate the right draft.
@@ -16,14 +18,15 @@ Each reader is a new subagent with no memory of the conversation. In Claude Code
 
 Supply only the artifact, the audience, the assignment and any viewing instructions. Withhold the intended message, earlier reviews, the change list and author deliberations. Reserve analytic sources for an evidence reviewer or for adjudication after first impressions. A figure reader must open the image itself. A text description of a figure, or text extracted from a PDF, tests the description and says nothing about the figure.
 
-Use authorized processing paths for confidential or embargoed work. Subagents of the same host are normally the same path as the coordinator. A service that cannot accept the material is unavailable for that assignment.
-
 ## First round: independent interpretations
 
 Give at least two readers different assignments, and three or four for a full manuscript. Choose perspectives that could reasonably disagree about this artifact.
 
+For a substantial abstract or a paper nearing submission, use one existing first-round slot for a prospective reviewer when the invitation matters. Show only the title and abstract. Withhold author names, journal, letter, body, figures and prior comments. Record the unaided reading before inviting criticism. If the format omits an abstract, use the actual invitation excerpt or skip this perspective. A local wording edit needs no panel.
+
 | Perspective | What to ask |
 |---|---|
+| Prospective reviewer | What remains unresolved? What was compared, in whom, over what time, and how large was the difference? What changed your view, even on replication? Which expertise would help judge it? Identify the decisive phrase or missing fact. |
 | Clinical or field reader | What question does the study answer, for whom, against which comparator, and how would this information change your understanding? Which sentence first made that clear? |
 | Methods or statistical reader | Recover the design, population, time origin, estimand or measured contrast and main inference. Identify any stronger reading the wording invites. If verifying a value, request the relevant source separately. |
 | Figure-first reader | What drew your eye first? Decode one mark, interval or percentage and compare the groups. What did the caption add or change, and what does the paper ask this display to establish? Locate the cue that drove any reversal. Check hierarchy, fit to the journal, alignment and legibility. |
@@ -49,6 +52,8 @@ Classify each material observation by what would change for the reader. A numeri
 The coordinator chooses which suggestions to use, adapt or decline. Readers tend to ask for more: another caveat, another analysis, another paragraph of background. Adopt what makes the argument more revealing, more correct, or easier to understand. When readers recognize the main estimate but miss the scientific argument, check whether the manuscript actually connects the findings and gives the interpretation room. A narrower claim is useful when it fixes a misleading inference. A broader hypothesis may be worth developing in the Discussion. Decline what would only make it longer, more hedged or more defensive, and do not add a caveat simply because a reader imagined an objection. A misreading, on the other hand, is evidence even when the text is technically correct: if one careful reader took a percentage to have the wrong denominator, other readers will too.
 
 Keep a short working note with the version, location, observed misreading or suggestion, evidence, decision and artifact changed. Preserve the author's approved wording and design choices where they still serve the study. For review-only requests, leave the source intact and make the proposed remedy clear. If a revised candidate is needed for a requested second round, use a separately identified working copy within the authorized scope; otherwise run the next read independently on the same version and report the scope.
+
+For the invitation, compare the first impression with the [study evidence](manuscript-evidence-audit.md) and the venue. If only the Results reveal that a score was tested unchanged at outside hospitals, move that fact into the abstract. If the design cannot answer the question, address the analysis or withdraw the claim. When a clear replication changes confidence, preserve it. If little changes for this readership, distinguish a different audience from a genuinely thin contribution. A reader's enthusiasm or reluctance cannot decide publication.
 
 ## Second round: read the delivered version afresh
 
